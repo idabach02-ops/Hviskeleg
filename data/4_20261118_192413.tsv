@@ -1,0 +1,321 @@
+deltager	ja_tast	trial	block	condition	volume	stemme	congruent	sample	probe	tast	svar	korrekt	rt
+4	s	16	1	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/132.mp3	Det var en englænder som havde glemt frugterne	l	False	1	2.0868583749979734
+4	s	10	1	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/344.mp3	Det var sjovt at hunden vendte sig mod en dame	s	True	1	1.664926249999553
+4	s	7	1	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/243.mp3	Vi er kendte fordi vi har forandret branchen	l	False	1	3.936637166014407
+4	s	13	1	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/46.mp3	Jeg foretrækker altid fred og ro på min ferie	s	True	1	1.886520791973453
+4	s	4	1	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/218.mp3	De vil meddele hvornår de tæller stemmerne	l	False	1	2.50347720796708
+4	s	3	1	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/346.mp3	Vi skal fordele alt materialet blandt deltagerne	l	False	1	1.602944792015478
+4	s	8	1	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/95.mp3	Han takkede både for koncerten og for omgangen	s	True	0	2.142674917005934
+4	s	6	1	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/82.mp3	Under dansen smed en herre sin hat op i luften	l	False	0	1.6000525000272319
+4	s	12	1	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/43.mp3	I november modtog vi en spændende ansøgning	l	False	1	3.365480583976023
+4	s	1	1	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/70.mp3	Der er mange bilister der godt kan håndtere tæt trafik	s	True	1	2.2322717499919236
+4	s	11	1	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/181.mp3	Der er en landmand der uddeler gratis pærer	s	True	0	1.6105282920179889
+4	s	15	1	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/249.mp3	Hun vil uddanne sig til betjent eller lærer	s	True	0	1.8936001670081168
+4	s	5	1	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/322.mp3	Det var det lave tryk som skabte stormen	l	False	0	2.120534999994561
+4	s	14	1	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/125.mp3	Vi er optimistiske selvom vores træner er stoppet	s	True	1	1.9601139159640297
+4	s	2	1	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/45.mp3	Det var vores bus som havde passeret grænsen	l	False	0	1.0214508749777451
+4	s	9	1	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/127.mp3	Jeg har sagt hvad han skal øve sig på inden koncerten	s	True	1	1.6308923329925165
+4	s	26	2	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/226.mp3	Deres samtaler drejede sig typisk kun om sport	s	True	1	2.1793690829654224
+4	s	25	2	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/129.mp3	På onsdag skal jeg ud og handle med en veninde	s	True	1	2.219941666990053
+4	s	22	2	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/320.mp3	Den her vej fører jer direkte ind til centrum	l	False	0	1.0792258749715984
+4	s	28	2	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/112.mp3	Det var gæsten som pludselig forlod lejligheden	s	True	0	1.6254095829790458
+4	s	30	2	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/242.mp3	Han ville fremstille sine påstande i radioen	s	True	1	1.4184925419976935
+4	s	24	2	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/83.mp3	Hun har ofte hældt en lille smule vand i sit hår	l	False	1	1.1511322919977829
+4	s	21	2	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/325.mp3	Hun var meget opmærksom når hun kogte pasta	s	True	1	1.4146754160174169
+4	s	18	2	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/234.mp3	Han var tit glad når han uddelte pakker	l	False	0	1.13086429098621
+4	s	19	2	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/195.mp3	De har afvist at de vil uddele flere cykler lige nu	s	True	0	1.1680859579937533
+4	s	17	2	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/146.mp3	Det er rigtigt at kongressen vil påtage sig projektet	l	False	0	1.644051290990319
+4	s	32	2	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/150.mp3	Det var lidt sjovt at skyen lignede en kanin	s	True	0	1.249191792041529
+4	s	23	2	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/131.mp3	De omtalte heldigvis at vi har øget produktionen	s	True	0	1.443179499998223
+4	s	27	2	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/300.mp3	Vores magasin vil gerne trykke flere digte	s	True	0	1.4071352499886416
+4	s	31	2	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/208.mp3	En eller anden journalist ventede på mig i gangen	s	True	0	1.2471423330134712
+4	s	20	2	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/153.mp3	Vi vil gerne fejre at vi skal på udflugt i morgen	l	False	1	1.7088633330422454
+4	s	29	2	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/73.mp3	Jeg bestemte hvad vi skulle lege sidste søndag	l	False	0	1.8197095830109902
+4	s	33	3	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/84.mp3	Vi konkluderede at vi burde igangsætte madlavningen	s	True	1	1.5329130830359645
+4	s	44	3	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/275.mp3	De har afsløret hvem der byggede møblerne	s	True	0	2.2456949169863947
+4	s	37	3	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/360.mp3	Hun var populær fordi hun ville højne niveauet	l	False	0	1.614514707995113
+4	s	38	3	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/89.mp3	Han har også lært hvordan man driver forretning	s	True	1	1.232103125017602
+4	s	42	3	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/209.mp3	Han testede hvor meget kæden kunne klare	l	False	0	0.8233302920125425
+4	s	40	3	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/119.mp3	På søndag skal vi nok fordele alle opgaverne	s	True	0	0.8837708329665475
+4	s	41	3	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/201.mp3	Han havde tegnet ansigter på alle maskinerne	s	True	1	1.0803857499849983
+4	s	45	3	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/254.mp3	Hun har foreslået at vi også takker borgerne	l	False	0	2.561169292021077
+4	s	34	3	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/74.mp3	Det var meget vigtigt at bandet kunne spille i takt	l	False	0	4.952781958971173
+4	s	47	3	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/223.mp3	Det var oppositionen som dominerede debatten	s	True	0	1.3580142919672653
+4	s	46	3	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/139.mp3	Det vil medføre en gevinst for hele samfundet	s	True	1	2.4836430409923196
+4	s	43	3	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/210.mp3	Det var svært for ham at parkere vognen	l	False	1	1.2714220419875346
+4	s	48	3	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/303.mp3	Hun vil vise os hvordan hun løste problemet	s	True	0	2.1342214579926804
+4	s	35	3	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/332.mp3	Det er dit kor som skal underholde pensionisterne	l	False	1	1.4916720420005731
+4	s	36	3	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/350.mp3	Der var et krydderi der forbedrede smagen	s	True	0	1.1381146669737063
+4	s	39	3	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/107.mp3	De bager faktisk kun småkager omkring jul	l	False	1	0.8780141250463203
+4	s	52	4	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/171.mp3	Det er et hold som kan vinde superligaen	l	False	1	0.998339792015031
+4	s	50	4	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/34.mp3	Hendes chauffør rakte hende en værdifuld ring	s	True	1	0.8899729160475545
+4	s	51	4	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/91.mp3	På den egn koger man typisk kyllingerne i vin	s	True	0	1.1232322500436567
+4	s	60	4	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/349.mp3	Protesterne spredte sig hurtigt til hele byen	l	False	1	1.4749521249905229
+4	s	49	4	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/318.mp3	Det er forståeligt at hun steg så hurtigt i graderne	s	True	1	1.6206830420414917
+4	s	53	4	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/252.mp3	Næste år vil jeg gerne fortsætte som ordfører	s	True	1	0.8247270419960842
+4	s	56	4	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/356.mp3	Hun ønskede egentlig at de ville renovere teateret	l	False	1	1.17345933400793
+4	s	59	4	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/262.mp3	De indkøber for eksempel drikkevarer til forbrugerne	s	True	0	1.1513943750178441
+4	s	63	4	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/182.mp3	Han var for hurtig da han planlagde konkurrencen	s	True	0	0.9545916250208393
+4	s	55	4	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/328.mp3	Det var hemmeligt at vi havde optaget en film	s	True	0	0.9698971670004539
+4	s	54	4	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/245.mp3	De vil undersøge hvordan man kan forbedre reglerne	l	False	0	0.757172041980084
+4	s	62	4	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/333.mp3	Han reddede både sin kone og ven i sikkerhed	l	False	0	3.1523529589758255
+4	s	64	4	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/268.mp3	Han viste os hvordan man skal binde et tørklæde	s	True	0	1.2085142079740763
+4	s	58	4	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/31.mp3	Det her brød passer faktisk meget fint til suppen	l	False	0	1.3387985420413315
+4	s	57	4	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/111.mp3	Han håber at vi efterlader vores halvdel på øen	s	True	1	1.4597541249822825
+4	s	61	4	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/77.mp3	Det er en sejr som virkelig kan forene vores by	s	True	1	1.2375688329921104
+4	s	70	5	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/227.mp3	Det var praktisk at operationen foregik om sommeren	l	False	0	1.305504416988697
+4	s	68	5	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/172.mp3	Det kan ende med en førsteplads eller en tredjeplads	l	False	1	1.2804209999740124
+4	s	80	5	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/25.mp3	Under de betingelser vil vi gerne arbejde på skibet	s	True	0	1.6228414999786764
+4	s	65	5	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/144.mp3	De bliver lykkelige når deres favorit scorer	s	True	1	2.5116599580505863
+4	s	67	5	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/256.mp3	Han tiltrak bare mere arbejde og flere kunder	l	False	1	1.7553949170396663
+4	s	75	5	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/81.mp3	Det er korrekt at jorden bevæger sig gennem rummet	s	True	0	1.3172419170150533
+4	s	69	5	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/255.mp3	Det var et foto som skulle forestille hendes datter	s	True	1	2.464475999993738
+4	s	77	5	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/62.mp3	Det var en titel som afspejlede hendes succes	s	True	1	1.2371039579738863
+4	s	73	5	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/99.mp3	Vi fornemmede hvem der kunne bruge mere papir	l	False	0	0.9863859160104766
+4	s	71	5	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/85.mp3	Det var en scene som instruktøren havde foreslået	s	True	0	0.71144408400869
+4	s	78	5	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/155.mp3	Hun kan godt fremstå lidt kølig eller formel i starten	l	False	0	2.147394833038561
+4	s	76	5	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/347.mp3	De gentog at man ikke må pille ved bilerne	s	True	0	1.1918930830433965
+4	s	74	5	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/30.mp3	Vi var trygge fordi min søster havde anbefalet stedet	l	False	0	1.1501837499672547
+4	s	66	5	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/47.mp3	Der var nogle lærere der ville oprette en forening	l	False	0	1.2973579170065932
+4	s	72	5	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/236.mp3	Hun forstår hvorfor man skal inddrage forældrene	s	True	0	1.3230075419996865
+4	s	79	5	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/284.mp3	De havde allerede hængt stjerner i vinduerne	s	True	0	1.0730334159452468
+4	s	85	6	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/289.mp3	Vi beklager at vi bankede på midt i udsendelsen	l	False	0	1.8972800830379128
+4	s	81	6	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/334.mp3	Der var en dreng der havde pustet balloner op	s	True	1	0.7203151669818908
+4	s	87	6	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/324.mp3	Der er mange sangere der nyder godt af festivalerne	l	False	1	0.5434943329892121
+4	s	83	6	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/97.mp3	Jeg er ansvarlig imens firmaet undersøger kontrakten	s	True	0	0.23518100002547726
+4	s	82	6	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/260.mp3	Det var klogt at sportsdirektøren indgik et forlig	l	False	0	0.5634500830201432
+4	s	93	6	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/329.mp3	I næste sæson kan de kvalificere sig til superligaen	s	True	1	1.0532188749639317
+4	s	95	6	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/276.mp3	Det var klogt at han brugte sine muligheder	s	True	0	0.8911769589758478
+4	s	90	6	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/307.mp3	De havde valgt at inddrage alt personalet	s	True	1	1.4697570000425912
+4	s	88	6	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/22.mp3	I bliver rige hvis efterspørgslen pludselig vokser	l	False	1	1.2324201670126058
+4	s	89	6	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/224.mp3	Deres udspil fristede både mig og min chef	s	True	1	1.1263209170429036
+4	s	84	6	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/36.mp3	Det bliver pasta som skal erstatte den sædvanlige ret	s	True	0	0.911833000020124
+4	s	86	6	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/337.mp3	Vi skal bære alle møblerne op på femte sal	s	True	1	1.19675137498416
+4	s	94	6	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/292.mp3	Der er en kat der gemmer sig bag blomsterne	s	True	1	1.1681632499676198
+4	s	96	6	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/92.mp3	Deres rådgiver overbeviste os på fem minutter	l	False	1	1.5675807910156436
+4	s	91	6	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/343.mp3	De beskrev hvad de havde repareret ved knallerten	l	False	1	1.8135161669924855
+4	s	92	6	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/152.mp3	En konsulent har hjulpet hende med regnskabet	s	True	0	0.8864431670517661
+4	s	106	7	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/68.mp3	Han argumenterede for at vi skulle udgive en tegneserie	s	True	1	1.6339674170012586
+4	s	100	7	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/267.mp3	Langt de fleste forandringer begynder i storbyerne	l	False	1	0.9559381669969298
+4	s	108	7	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/261.mp3	I den her park kan man sætte sig i skyggen	s	True	0	0.9668672080151737
+4	s	111	7	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/305.mp3	Efter skolen begyndte han vistnok på gymnasiet	s	True	0	1.05549300002167
+4	s	104	7	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/39.mp3	De var kendte før teateret hævede niveauet	l	False	1	1.9293458340107463
+4	s	109	7	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/335.mp3	Han bliver ivrig når I kommenterer hans værk	l	False	0	2.02507566701388
+4	s	105	7	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/321.mp3	Vi risikerer at de vil gennemgå vores regnskab	s	True	1	1.8580198329873383
+4	s	107	7	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/199.mp3	Der var en gruppe der straks forlod teateret	l	False	1	0.539565707964357
+4	s	99	7	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/286.mp3	Det er sandt at jeg respekterer mine kollegaer	s	True	0	0.9866537080379203
+4	s	97	7	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/106.mp3	Der var nogle eksperter der blandede sig i debatten	l	False	0	1.0942380420165136
+4	s	103	7	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/270.mp3	I den her sæson må vi nok droppe håndbold	l	False	1	1.5481551249977201
+4	s	110	7	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/192.mp3	Jeg kan selv vælge hvem der skal lede mit firma	s	True	1	1.198078292014543
+4	s	102	7	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/104.mp3	Det er en teknisk fejl som har afbrudt showet	l	False	0	1.4692142080166377
+4	s	101	7	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/98.mp3	Kunstneren havde virkelig boet midt på en strand	s	True	1	2.3534928750013933
+4	s	112	7	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/11.mp3	Der var et marked der lå på det grønne areal	s	True	0	1.2440836669993587
+4	s	98	7	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/163.mp3	Det var en avis som ville begrænse sit forbrug	l	False	0	1.3012942919740453
+4	s	117	8	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/348.mp3	Det er en strategi som kan begrænse truslen	s	True	1	1.8832113340031356
+4	s	126	8	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/273.mp3	Der er en leder der tilbød os nogle forbedringer	s	True	1	0.929941583017353
+4	s	123	8	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/18.mp3	Det bekræftede at man kan dele alle lige tal med to	s	True	0	1.4901741249486804
+4	s	119	8	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/17.mp3	En rådgiver havde netop oprettet den for et ægtepar	l	False	1	0.9079885419923812
+4	s	120	8	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/217.mp3	I kan finde alle tallerkenerne bagerst i skabet	l	False	1	0.9947975419927388
+4	s	115	8	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/306.mp3	Vi kan skræddersy en plan til jeres virksomhed	l	False	1	1.8017492910148576
+4	s	128	8	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/288.mp3	Vi overlod selvfølgelig alle opgaverne til fagfolk	s	True	0	1.5256450840388425
+4	s	121	8	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/64.mp3	Han er kendt selvom han kun tager sære roller	s	True	1	1.2499033749918453
+4	s	113	8	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/239.mp3	Forhandleren fristede os med italiensk is	l	False	0	1.4355102919507772
+4	s	125	8	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/257.mp3	Der er ret mange amerikanere der ejer en gård	s	True	1	1.0135012089740485
+4	s	114	8	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/336.mp3	Det er skønt at I vil overholde vores aftale	l	False	0	0.6293480829917826
+4	s	116	8	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/340.mp3	Hun træner især sin ryg og sine arme	l	False	1	0.9486967920092866
+4	s	122	8	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/178.mp3	Deres indsats sikrede dem et nyt mandat	s	True	1	0.9762913340236992
+4	s	118	8	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/20.mp3	Lastbilerne larmede og støjede tæt ved vores hus	l	False	0	1.0013563330285251
+4	s	127	8	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/61.mp3	Min mand råbte et eller andet til maleren	l	False	1	1.7727592919836752
+4	s	124	8	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/341.mp3	Der er få kommuner der vil øge kontrollen	s	True	0	1.6136918749543838
+4	s	134	9	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/170.mp3	Brugerne kan henvende sig til vores afdeling	s	True	1	0.5753134590340778
+4	s	138	9	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/164.mp3	Han havde gennemstegt og krydret bøfferne	s	True	1	1.3333834999939427
+4	s	141	9	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/345.mp3	I februar skal jeg optræde med mit band	s	True	1	1.2767109160195105
+4	s	131	9	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/23.mp3	Chefen opdagede hvem der havde repareret lampen	l	False	1	0.8534302500193007
+4	s	130	9	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/158.mp3	Beboerne befinder sig egentlig godt i deres lejligheder	l	False	0	1.181823415972758
+4	s	142	9	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/53.mp3	Det er min ven som har den røde campingvogn	s	True	1	1.107074624975212
+4	s	136	9	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/228.mp3	I februar drømmer vi ofte om solskin og ferie	l	False	1	1.8933106670156121
+4	s	140	9	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/72.mp3	Prisen hænger næsten altid sammen med kvaliteten	l	False	1	1.757163957983721
+4	s	132	9	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/189.mp3	Der er ret mange dansere der går til tennis	l	False	1	1.0847103749983944
+4	s	139	9	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/186.mp3	Selskabet har faktisk publiceret otte artikler	s	True	0	1.0866737079923041
+4	s	144	9	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/352.mp3	Han vidste at de skulle lede længe efter skatten	l	False	1	2.3392228329903446
+4	s	133	9	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/251.mp3	Han lærte hvordan man kan indrette sin hverdag	s	True	1	2.162142999994103
+4	s	129	9	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/173.mp3	Hun er dygtig fordi hun selv kunne løse problemet	l	False	0	1.8970159169984981
+4	s	135	9	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/117.mp3	De så hvordan han flyttede sig med bolden	s	True	0	1.4814234579680488
+4	s	143	9	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/174.mp3	Han har endelig fundet glæden i arbejdet	s	True	0	1.2794863750459626
+4	s	137	9	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/60.mp3	I december nedlagde de endelig stationen	s	True	1	1.328636166988872
+4	s	146	10	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/78.mp3	Han var lettet fordi de havde underskrevet dokumentet	l	False	0	2.291601750010159
+4	s	158	10	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/237.mp3	Det er helt åbenlyst at vi kun fejrer vinderne	s	True	1	1.4204906249651685
+4	s	153	10	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/121.mp3	De påpeger at de har orienteret deres købere	s	True	1	1.4703944160137326
+4	s	156	10	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/188.mp3	Hun dukkede pludselig op med et glas og en sodavand	s	True	0	1.2484997499850579
+4	s	149	10	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/108.mp3	Det er godt at næstformanden overtog kontrollen	l	False	0	1.037495874974411
+4	s	150	10	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/339.mp3	Det var politikerne som dominerede debatten	s	True	1	0.8669175420072861
+4	s	159	10	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/160.mp3	Det er fint at borgmesteren kan inspirere landsholdet	s	True	0	1.2903184169554152
+4	s	148	10	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/277.mp3	I begyndelsen skjulte han hunden på sit værelse	l	False	1	1.0330066250171512
+4	s	157	10	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/187.mp3	Hun syntes at vi skulle variere spørgsmålene	s	True	1	1.621811791032087
+4	s	160	10	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/212.mp3	Han havde overladt alle sine forretninger til datteren	s	True	0	1.5960902909864672
+4	s	152	10	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/32.mp3	Det er positivt at flertallet kan påvirke samfundet	l	False	1	0.9994405000470579
+4	s	147	10	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/310.mp3	I den her sal plejer vi at træne uden sko	s	True	0	0.8994610839872621
+4	s	154	10	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/259.mp3	Vi har opsporet hvem der først oversatte sloganet	s	True	1	0.9291057090158574
+4	s	145	10	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/200.mp3	Jeg var færdig da jeg nåede til den femte kilometer	l	False	0	0.8768112090183422
+4	s	151	10	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/207.mp3	De er omhyggelige når de behandler et lovforslag	s	True	0	1.2353923750342801
+4	s	155	10	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/326.mp3	Museet befinder sig i en park tæt ved søen	l	False	1	1.2182979579665698
+4	s	166	11	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/222.mp3	Hun håbede at hun kunne udstille sine malerier	l	False	0	1.1974083749810234
+4	s	167	11	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/215.mp3	Der var et barn der gerne ville trække i mit hår	s	True	0	1.7037053749663755
+4	s	171	11	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/177.mp3	I oktober skal vi nok standse byggeriet	l	False	1	1.172451083024498
+4	s	172	11	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/312.mp3	Vi forudså at vi ville mærke en forbedring	s	True	0	0.8111146250157617
+4	s	173	11	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/149.mp3	Ugebladet citerede ham for den bemærkning	s	True	1	1.1275962499785237
+4	s	164	11	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/205.mp3	Hun sagde at hun gerne ville forberede vidnet	l	False	1	0.9174079580116086
+4	s	168	11	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/14.mp3	De gættede på hvem der først ville springe ned fra scenen	l	False	1	1.2126010420033708
+4	s	174	11	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/269.mp3	Det er imponerende at de har vundet guld	s	True	1	1.2744914999930188
+4	s	170	11	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/220.mp3	I marts giftede hun sig med en overlæge	s	True	1	0.8528024579863995
+4	s	169	11	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/10.mp3	Han undrede sig over deres fantasi og deres mod	s	True	1	1.195866083027795
+4	s	175	11	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/290.mp3	Det var en af sangerne som gik i pausen	l	False	1	1.3199012500117533
+4	s	161	11	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/211.mp3	På tirsdag kan vi svare på din henvendelse	s	True	1	2.21189500001492
+4	s	162	11	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/285.mp3	Vi vil nævne hvorfor vi udleverer dokumenterne	l	False	0	1.3515767920180224
+4	s	176	11	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/28.mp3	De diskuterede både revolutionen og dens betydning	s	True	0	1.48620604199823
+4	s	165	11	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/191.mp3	Vi vil først spørge vores nabo om ændringerne	s	True	1	1.2848872499889694
+4	s	163	11	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/162.mp3	De måtte faktisk bære skrivebordet helt hen til skolen	s	True	0	1.2015508750337176
+4	s	181	12	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/135.mp3	Min bror havde faktisk allerede iført sig dragten	s	True	1	1.058870917011518
+4	s	183	12	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/297.mp3	Jeg havde oplyst køberen om det præcise beløb	s	True	0	1.282881457998883
+4	s	191	12	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/147.mp3	Han havde accepteret at de ændrede spillet	s	True	0	2.015348707966041
+4	s	188	12	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/229.mp3	Vores kaptajn præsenterede mig for ministeren	s	True	0	1.4606890000286512
+4	s	180	12	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/295.mp3	Vi har skrevet ned hvordan vi plejer at arbejde	l	False	1	1.9246627499815077
+4	s	186	12	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/315.mp3	Jeg er grundig når jeg formulerer en annonce	s	True	1	1.4404946669819765
+4	s	178	12	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/185.mp3	I morgen vil de åbenbart forstærke gulvet	l	False	0	0.782573834003415
+4	s	187	12	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/12.mp3	Det er dejligt hvis kommunen gerne vil støtte byggeriet	l	False	1	1.5290510830236599
+4	s	184	12	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/246.mp3	Det var ærgerligt at jeg stadig sad på den post	l	False	1	1.6137652909965254
+4	s	190	12	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/128.mp3	Det er unikt at en film kan udløse så meget glæde	s	True	1	1.303319124970585
+4	s	179	12	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/94.mp3	Det var en sønderjysk dreng som scorede målet	s	True	0	1.3338253339752555
+4	s	185	12	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/15.mp3	Det er naturligt at ægteskabet former vores tilværelse	s	True	1	1.625609999988228
+4	s	177	12	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/140.mp3	Vi fastslog at vi gerne vil hjælpe passagererne	l	False	0	1.4362337920465507
+4	s	192	12	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/138.mp3	Efter ferien kan vi rette vores fokus mod fremtiden	l	False	1	1.3681833749869838
+4	s	182	12	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/49.mp3	Koen vil jo bare gerne varme sig i solen	s	True	1	1.420851250004489
+4	s	189	12	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/219.mp3	Det er muligt at tegningerne virker ret enkle	s	True	1	1.7532868330017664
+4	s	207	13	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/355.mp3	De burde rette deres interesse mod fortiden	s	True	0	1.2438828340382315
+4	s	202	13	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/124.mp3	Der var en overlæge der smilede til min tante	s	True	1	1.0754019579617307
+4	s	199	13	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/342.mp3	Hun var usædvanlig fordi hun godt kunne lide snevejr	l	False	1	1.5568146249861456
+4	s	196	13	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/69.mp3	Alle flaskerne skal selvfølgelig indeholde vin	s	True	0	1.246665375016164
+4	s	194	13	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/309.mp3	Han forsøger at opbygge et netværk og en portefølje	l	False	0	1.6489580000052229
+4	s	208	13	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/59.mp3	Det er interessant at turisterne må spise i bussen	s	True	0	1.0994841660140082
+4	s	203	13	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/165.mp3	Der er et par der har udarbejdet nogle retningslinjer	s	True	0	1.5788568339776248
+4	s	201	13	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/302.mp3	Jeg var venlig selvom de fastholdt deres kritik	s	True	1	2.0546849580132402
+4	s	200	13	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/120.mp3	Hun kunne selvfølgelig forvandle mælk til ost	l	False	1	1.231685207982082
+4	s	195	13	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/241.mp3	Det var en politiker som havde formuleret forslaget	s	True	0	1.0122361659887247
+4	s	198	13	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/113.mp3	Han betragter ofte de andre bilister eller trafikken	l	False	0	1.0603807920124382
+4	s	204	13	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/66.mp3	Det afhang af hvor de kunne anbringe bordene	l	False	1	0.9613979170098901
+4	s	205	13	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/214.mp3	Det vil enten begejstre eller irritere køberne	s	True	1	0.7569593340158463
+4	s	206	13	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/114.mp3	Der er regioner der stadig tillader afstemninger	s	True	1	1.0264422080363147
+4	s	197	13	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/258.mp3	Mit barnebarn gled frem og tilbage på det glatte gulv	s	True	1	1.2513669999898411
+4	s	193	13	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/283.mp3	Han var vågen da hans partner bankede på ruden	l	False	0	1.267832665995229
+4	s	212	14	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/122.mp3	Det er en plan som kan fremme beskæftigelsen	l	False	1	0.6941207080380991
+4	s	217	14	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/142.mp3	De har muligvis skadet enten taget eller dørene	s	True	1	1.0729143749922514
+4	s	219	14	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/280.mp3	Det er vores blad som skal vælge vinderen	s	True	0	1.1895048330188729
+4	s	220	14	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/193.mp3	Det er godt at de vil lytte til vores forslag	s	True	0	0.9495648750453256
+4	s	221	14	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/100.mp3	Det var forståeligt at anbefalingen imponerede forhandleren	l	False	0	1.836053124978207
+4	s	224	14	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/168.mp3	Det var mærkeligt at alle stjernerne lød så almindelige	s	True	0	1.3093208330101334
+4	s	218	14	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/40.mp3	Det her nummer overraskede os under premieren	s	True	1	2.0989310000441037
+4	s	213	14	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/79.mp3	Min kollega glemte sin taske på biblioteket	l	False	0	1.3085432919906452
+4	s	210	14	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/167.mp3	Han erkendte at han måtte udsætte arrangementet	s	True	1	1.1987460830132477
+4	s	216	14	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/206.mp3	Han smilede og lo altid ad deres historier	l	False	1	1.2508036670042202
+4	s	222	14	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/357.mp3	Det var bestyrelsen som havde vedtaget projektet	s	True	1	0.9403495829901658
+4	s	223	14	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/202.mp3	Hun forklarer hvordan vi skal binde buketterne	l	False	1	1.8643623340176418
+4	s	215	14	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/354.mp3	I anden halvleg skal vi satse mere på angreb	s	True	0	0.9866070419666357
+4	s	209	14	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/264.mp3	Jeg har allerede vænnet mig til den hårde træning	l	False	0	1.290922167012468
+4	s	211	14	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/133.mp3	Der er mange følelser der minder om venskab	s	True	0	1.4732561249984428
+4	s	214	14	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/41.mp3	De har selv valgt hvem der skal designe huset	l	False	0	1.308395791973453
+4	s	233	15	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/313.mp3	Det er et lys som kan brænde i tre døgn	s	True	1	1.1321751659852453
+4	s	236	15	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/116.mp3	Dagbladet havde dokumenteret hele hændelsen	s	True	0	0.8924550829688087
+4	s	234	15	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/166.mp3	I burde nok drøfte ordningen med en dommer	s	True	1	1.0576165830134414
+4	s	227	15	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/279.mp3	De fremhæver at de forstår vores værdier	s	True	0	1.2086926249903627
+4	s	239	15	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/136.mp3	Vi har forklaret hvordan man kan følge med i sagen	l	False	1	1.222230208979454
+4	s	229	15	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/238.mp3	I går fungerede radioen kun om formiddagen	s	True	1	1.5030957920243964
+4	s	225	15	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/183.mp3	Min ven arbejder stadigvæk på et landbrug	s	True	1	1.4866837920271792
+4	s	240	15	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/35.mp3	Jeg vil tilføje at han har offentliggjort den her rapport	l	False	1	1.4588273330009542
+4	s	235	15	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/359.mp3	Der er mange økonomer der skriver om pension	s	True	0	1.1578440829762258
+4	s	238	15	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/233.mp3	Der var mange passagerer der sov i lufthavnen	l	False	0	1.7895858749980107
+4	s	231	15	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/266.mp3	De var meget glade fordi vi stemte på deres idé	s	True	0	1.172981332987547
+4	s	237	15	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/274.mp3	Hun er sød selvom jeg parkerede på hendes plads	l	False	0	2.172580124984961
+4	s	232	15	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/75.mp3	På fredag skal vi køre ned til et billigt hotel	l	False	1	1.559452000015881
+4	s	228	15	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/143.mp3	Der var en musiker der virkelig begejstrede kritikerne	s	True	0	1.2019237920176238
+4	s	230	15	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/230.mp3	Hun har tilladt at vi ryger på vores værksted	l	False	0	0.837189625017345
+4	s	226	15	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/55.mp3	Der er en elev der tit vinker til vores rektor	s	True	1	2.0441923750331625
+4	s	248	16	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/232.mp3	Han har både drevet et flyselskab og et hotel	l	False	1	0.8675681250169873
+4	s	253	16	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/109.mp3	Hver måned afsætter de tyve kilo kartofler	s	True	1	0.5818619590136223
+4	s	255	16	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/148.mp3	Jeg uddannede mig til tømrer efter folkeskolen	l	False	1	1.2811448340071365
+4	s	241	16	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/216.mp3	Vi var trygge selvom vi havde sparet på sikkerheden	s	True	1	0.5803509170073085
+4	s	256	16	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/71.mp3	Hun bliver dygtig hvis hun træner hver morgen	l	False	1	1.9510745000443421
+4	s	245	16	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/123.mp3	Vi burde kende både sproget og traditionerne	s	True	1	1.590616291970946
+4	s	250	16	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/271.mp3	Det var en periode som prægede vores generation	s	True	1	1.3224216250237077
+4	s	242	16	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/299.mp3	Det er kun domstolen som kan dømme i sagen	l	False	0	0.7065513330162503
+4	s	243	16	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/159.mp3	Jeg har forstået hvorfor han isolerede sit sommerhus	s	True	0	0.9079063339740969
+4	s	247	16	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/26.mp3	Du registrerede vel at vi brugte alle dine materialer	s	True	0	1.0002374590258114
+4	s	254	16	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/24.mp3	Det var rigtigt at familierne gerne måtte leje en bolig	s	True	1	1.1990142079885118
+4	s	252	16	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/291.mp3	Man skal helst både rulle og folde dejen	l	False	1	0.6273692499962635
+4	s	244	16	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/180.mp3	Han havde fortjent både præmien og gaverne	l	False	1	0.695145333011169
+4	s	249	16	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/27.mp3	Det er vejret som næsten har ødelagt vores forsøg	l	False	0	1.4721739580272697
+4	s	251	16	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/130.mp3	Han udviste altid respekt for sine modstandere	s	True	0	0.9993174580158666
+4	s	246	16	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/50.mp3	Han skal varsle hvornår han maler vores tag	s	True	1	0.7744967909529805
+4	s	270	17	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/151.mp3	Hver aften gentager han de samme replikker	s	True	1	0.807658415986225
+4	s	262	17	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/319.mp3	I vores kvarter låser vi nærmest aldrig dørene	l	False	0	0.9568074580165558
+4	s	264	17	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/58.mp3	Vi kan stadig huske hvad vi optog i studiet	s	True	0	0.8009111660066992
+4	s	266	17	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/314.mp3	Der var en rådgiver der analyserede valget	s	True	1	0.8111679580179043
+4	s	268	17	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/169.mp3	Hver eneste dag løfter de en hel masse sække	s	True	0	0.578497749986127
+4	s	261	17	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/190.mp3	Hun er stolt fordi vi reklamerer for hendes galleri	l	False	0	0.7822225419804454
+4	s	269	17	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/221.mp3	Jeg har lige købt en gave til min kammerat	s	True	1	1.419941750005819
+4	s	257	17	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/311.mp3	De ville flytte al maden ned til stranden	l	False	0	1.0452980420086533
+4	s	263	17	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/338.mp3	De tror vist at vi vil hilse på statsministeren	s	True	0	0.9185980829643086
+4	s	272	17	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/48.mp3	Hun bliver ret begejstret når hun fanger bolden	l	False	1	1.0122432500356808
+4	s	271	17	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/323.mp3	Han har tjent og brugt en hel masse penge	s	True	0	1.262445625034161
+4	s	259	17	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/203.mp3	I aften skal jeg optræde med mit band	l	False	1	0.7357510000001639
+4	s	260	17	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/103.mp3	Vi må antage at de vil udarbejde en rapport	s	True	0	0.8008635829901323
+4	s	265	17	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/358.mp3	Hun kom både til en udstilling og til en premiere	l	False	0	0.3026121669681743
+4	s	258	17	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/21.mp3	Der er banker der udbetaler renter hvert kvartal	l	False	0	0.6983134589972906
+4	s	267	17	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/194.mp3	Kommunen tilbød os heldigvis et alternativ	l	False	1	1.07352295902092
+4	s	287	18	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/240.mp3	Hun synes at jeg skal blande mig i diskussionerne	l	False	1	1.3570845419890247
+4	s	282	18	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/184.mp3	Det var klart at bordene tilhørte arbejdspladsen	s	True	1	1.0784761250251904
+4	s	285	18	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/90.mp3	Det er klart at pressen vil foretrække en sejr	s	True	1	1.1122098749619909
+4	s	278	18	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/196.mp3	Det var hans synspunkter som tiltalte min veninde	l	False	0	1.6654174999566749
+4	s	279	18	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/65.mp3	Dagbladene beskæftiger sig med udviklingen i udlandet	l	False	1	2.059418375021778
+4	s	288	18	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/37.mp3	Dyrlægen kiggede netop på dens stærke ben	s	True	0	0.8831152500351891
+4	s	273	18	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/115.mp3	Hun var meget seriøs mens retssagen foregik	l	False	0	0.9258597919833846
+4	s	283	18	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/141.mp3	Det er kun pressen som bruger meningsmålingen	s	True	0	0.8107786249602214
+4	s	277	18	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/317.mp3	Han nævnte hvem der havde løst vores problem	l	False	0	0.674188792007044
+4	s	281	18	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/225.mp3	Der er bare nogle argumenter der vejer tungere	l	False	0	1.2061568750068545
+4	s	284	18	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/33.mp3	Af princip lukker de ned for faglige debatter	s	True	0	1.062250416027382
+4	s	274	18	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/330.mp3	Hun takkede igen sin bror for mobiltelefonen	l	False	0	0.566549125011079
+4	s	280	18	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/42.mp3	Det var smart at børnene arrangerede min fødselsdag	s	True	0	0.8508704589912668
+4	s	276	18	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/63.mp3	De sammenlignede materialet med beton og stål	l	False	1	2.654890875041019
+4	s	286	18	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/197.mp3	Der er en skuespiller der henviser til min hjemmeside	s	True	1	0.920114915992599
+4	s	275	18	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/294.mp3	De burde fjerne de der skilte fra vores park	l	False	1	1.089529249991756
+4	s	295	19	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/316.mp3	Hun har kontaktet vedkommende i hemmelighed	l	False	1	2.2434958330122754
+4	s	297	19	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/88.mp3	Vores stykke tiltalte faktisk en seriøs forfatter	s	True	1	1.019132166984491
+4	s	291	19	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/38.mp3	Der er et tysk par der har budt på villaen	l	False	1	0.7765018749632873
+4	s	298	19	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/301.mp3	Der var et skib der landede i en jysk havn	s	True	1	0.9165444579557516
+4	s	292	19	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/179.mp3	Jeg håber at de renser cyklerne inden etapen	l	False	1	0.9126257919706404
+4	s	293	19	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/156.mp3	Der var flere lande der søgte en alliance	s	True	1	1.754424332990311
+4	s	303	19	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/96.mp3	Der er reklamer der opfordrer til mindre forbrug	s	True	0	1.1432282910100184
+4	s	296	19	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/235.mp3	De har åbnet et plejehjem på min vej	l	False	1	1.5999103339854628
+4	s	299	19	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/56.mp3	Hun blev udtaget fordi hun imponerede landstræneren	l	False	1	1.218930958013516
+4	s	290	19	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/353.mp3	Det er romantisk at han giftede sig med sin sygeplejerske	s	True	1	1.4732115410151891
+4	s	294	19	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/327.mp3	Han har indset hvor afgørende det er at forhandle	s	True	1	0.9420276249875315
+4	s	302	19	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/176.mp3	Det er flot at det her initiativ overhovedet eksisterer	s	True	1	1.1732857499737293
+4	s	289	19	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/67.mp3	De havde udsendt mailen til alle embedsmændene	l	False	0	0.8036021249718033
+4	s	301	19	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/263.mp3	Han hævdede rent faktisk at han ejede tre villaer	s	True	1	1.3338549170293845
+4	s	300	19	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/134.mp3	Hun var meget kreativ da hun indrettede sit kontor	s	True	0	1.2291948330239393
+4	s	304	19	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/16.mp3	For tiden fotograferer hun mest læger	l	False	1	1.7274593749898486
+4	s	305	20	1	1	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/76.mp3	Han opmuntrede os til at teste chokoladen	s	True	1	1.1270466669811867
+4	s	319	20	15	4	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/213.mp3	De hævder at hun altid overholder reglerne	s	True	0	1.2397192500066012
+4	s	307	20	3	1	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/204.mp3	Den her tegnestue har designet vores bibliotek	l	False	1	0.8174420419964008
+4	s	313	20	9	3	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/110.mp3	Damerne havde fulgt os helt hen til landsbyen	l	False	0	1.6431112920399755
+4	s	316	20	12	3	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/175.mp3	Vi bestemmer selv hvordan vi foretager målingerne	l	False	1	1.2757449999917299
+4	s	310	20	6	2	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/86.mp3	Der var medier der helst ville hylde parlamentet	s	True	1	1.201132417016197
+4	s	318	20	14	4	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/287.mp3	I april skal jeg igen synge sammen med mit kor	s	True	1	1.226748957997188
+4	s	308	20	4	1	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/161.mp3	I juli stod han selv for madlavningen i hjemmet	l	False	1	1.2495324580231681
+4	s	317	20	13	4	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/87.mp3	De er ivrige fordi en motorvej kan forbinde områderne	s	True	1	1.368313249957282
+4	s	306	20	2	1	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/304.mp3	Det er meget vigtigt at de udbreder den information	l	False	0	1.3918902080040425
+4	s	315	20	11	3	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/281.mp3	Hun genkendte både melodien og teksten	s	True	0	1.0626327079953626
+4	s	320	20	16	4	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/145.mp3	Hun har besluttet hvordan vi skal sænke tempoet	s	True	0	0.9486856670118868
+4	s	314	20	10	3	hvisket	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/247.mp3	Jeg ville ønske at vi kunne udskyde jubilæet	s	True	1	0.8633263329975307
+4	s	311	20	7	2	tale	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/253.mp3	Maleriet kostede os kun et mindre beløb	l	False	1	1.0797529590199701
+4	s	309	20	5	2	tale	True	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/tale/19.mp3	Det var vores rektor som var nået frem før halvlegen	l	False	0	1.0310079159680754
+4	s	312	20	8	2	hvisket	False	/Users/idabachjokumsen/Documents/3_semester/EM2/Kode/Run/audio/hvisket/282.mp3	Der var en læge der svarede på indlægget	s	True	0	1.0157914999872446

@@ -1,0 +1,321 @@
+deltager	ja_tast	trial	block	condition	volume	stemme	congruent	sample	probe	tast	svar	korrekt	rt
+13	l	8	1	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/222.mp3	Hun håbede at hun kunne udstille sine skulpturer	s	False	1	2.9358038902282715
+13	l	7	1	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/120.mp3	Hun kunne selvfølgelig forvandle mælk til ost	s	False	1	3.8389220237731934
+13	l	1	1	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/150.mp3	Det var lidt sjovt at skyen lignede en bamse	l	True	1	1.994776964187622
+13	l	11	1	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/147.mp3	Han havde accepteret at de ændrede spillet	s	False	1	3.184201955795288
+13	l	9	1	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/302.mp3	Jeg var venlig selvom de fastholdt deres kritik	l	True	1	2.5533461570739746
+13	l	2	1	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/324.mp3	Der er mange musikere der nyder godt af festivalerne	l	True	1	1.822026014328003
+13	l	14	1	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/74.mp3	Det var meget vigtigt at bandet kunne spille i takt	l	True	1	4.695378065109253
+13	l	5	1	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/261.mp3	I den her park kan man hvile sig i skyggen	l	True	1	3.818182945251465
+13	l	15	1	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/310.mp3	I den her sal plejer vi at træne uden sko	l	True	0	2.5248069763183594
+13	l	12	1	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/173.mp3	Hun er klog fordi hun selv kunne løse problemet	s	False	1	1.8211290836334229
+13	l	6	1	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/116.mp3	Dagbladet havde dokumenteret hele begivenheden	l	True	1	4.2083539962768555
+13	l	3	1	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/14.mp3	De gættede på hvem der først ville springe ned fra scenen	s	False	1	2.1812970638275146
+13	l	10	1	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/259.mp3	Vi har opsporet hvem der først oversatte sloganet	l	True	1	1.887929916381836
+13	l	4	1	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/287.mp3	I april skal jeg igen optræde sammen med mit kor	s	False	1	4.032881021499634
+13	l	13	1	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/47.mp3	Der var nogle lærere der ville oprette en forening	l	True	1	2.116204023361206
+13	l	16	1	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/335.mp3	Han bliver ivrig når I roser hans værk	s	False	1	3.0001959800720215
+13	l	20	2	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/69.mp3	Alle flaskerne skal selvfølgelig indeholde vin	l	True	0	2.5854721069335938
+13	l	18	2	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/129.mp3	På onsdag skal jeg ud og handle med en veninde	s	False	0	1.2999999523162842
+13	l	26	2	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/209.mp3	Han testede hvor meget kæden kunne klare	l	True	1	1.8627398014068604
+13	l	23	2	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/18.mp3	Det bekræftede at man kan dele alle lige tal med to	s	False	1	3.430760145187378
+13	l	28	2	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/297.mp3	Jeg havde oplyst køberen om det præcise beløb	l	True	0	2.6008899211883545
+13	l	32	2	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/71.mp3	Hun bliver dygtig hvis hun træner hver morgen	s	False	1	2.6760950088500977
+13	l	17	2	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/107.mp3	De bager faktisk kun rugbrød omkring jul	s	False	0	2.7766189575195312
+13	l	31	2	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/117.mp3	De så hvordan han flyttede sig med bolden	s	False	1	1.9508030414581299
+13	l	27	2	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/215.mp3	Der var et barn der gerne ville trække i mit hår	s	False	1	4.432930946350098
+13	l	25	2	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/223.mp3	Det var oppositionen som dominerede mødet	l	True	1	2.4713940620422363
+13	l	21	2	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/269.mp3	Det er imponerende at de har vundet guld	l	True	1	3.0089170932769775
+13	l	19	2	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/348.mp3	Det er en strategi som kan mindske truslen			0	
+13	l	29	2	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/336.mp3	Det er skønt at I vil overholde vores aftale	l	True	1	2.3334710597991943
+13	l	30	2	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/338.mp3	De tror vist at vi vil hilse på udenrigsministeren	l	True	1	2.3808629512786865
+13	l	24	2	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/60.mp3	I december lukkede de endelig stationen	l	True	0	2.8159899711608887
+13	l	22	2	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/246.mp3	Det var uheldigt at jeg stadig sad på den post	s	False	0	1.2607009410858154
+13	l	38	3	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/48.mp3	Hun bliver ret begejstret når hun griber bolden	l	True	1	3.952141046524048
+13	l	44	3	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/314.mp3	Der var en rådgiver der kommenterede valget	s	False	1	2.13687801361084
+13	l	34	3	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/25.mp3	Under de omstændigheder vil vi gerne arbejde på skibet	l	True	1	2.4944000244140625
+13	l	41	3	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/158.mp3	Beboerne befinder sig egentlig godt i deres lejligheder	l	True	1	4.227941036224365
+13	l	47	3	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/111.mp3	Han ønsker at vi efterlader vores halvdel på øen	s	False	1	3.845957040786743
+13	l	39	3	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/212.mp3	Han havde overladt alle sine forretninger til datteren	l	True	0	3.316220998764038
+13	l	33	3	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/224.mp3	Deres udspil fristede både mig og min chef	l	True	1	2.9956119060516357
+13	l	40	3	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/144.mp3	De bliver glade når deres favorit scorer	s	False	1	1.5854928493499756
+13	l	48	3	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/114.mp3	Der er kommuner der stadig tillader afstemninger	s	False	1	2.991481065750122
+13	l	35	3	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/33.mp3	Af princip lukker de ned for faglige debatter	l	True	0	3.6167778968811035
+13	l	46	3	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/172.mp3	Det kan ende med en førsteplads eller en andenplads	l	True	1	2.9755802154541016
+13	l	43	3	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/303.mp3	Hun vil vise os hvordan hun løste problemet	s	False	1	3.069556951522827
+13	l	36	3	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/152.mp3	En konsulent har hjulpet hende med regnskabet			0	
+13	l	42	3	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/53.mp3	Det er min ven som har den røde campingvogn	l	True	1	3.0666561126708984
+13	l	45	3	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/96.mp3	Der er kampagner der opfordrer til mindre forbrug	l	True	1	3.397059917449951
+13	l	37	3	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/140.mp3	Vi fastslog at vi gerne vil hjælpe passagererne	l	True	1	3.497715950012207
+13	l	50	4	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/143.mp3	Der var en komponist der virkelig begejstrede kritikerne	s	False	0	2.089440107345581
+13	l	51	4	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/86.mp3	Der var medier der helst ville hylde regeringen	l	True	0	3.609630823135376
+13	l	56	4	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/58.mp3	Vi kan stadig huske hvad vi optog i studiet	l	True	0	2.859203815460205
+13	l	62	4	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/24.mp3	Det var rigtigt at familierne gerne måtte leje en bolig	l	True	1	2.12962007522583
+13	l	64	4	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/149.mp3	Ugebladet citerede ham for den udtalelse	s	False	1	2.344951868057251
+13	l	61	4	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/316.mp3	Hun har mødt vedkommende i hemmelighed	l	True	1	3.2999179363250732
+13	l	60	4	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/240.mp3	Hun synes at jeg skal blande mig i diskussionerne	l	True	0	4.833531856536865
+13	l	55	4	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/264.mp3	Jeg har allerede vænnet mig til den lange træning	l	True	0	4.500093936920166
+13	l	52	4	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/113.mp3	Han iagttager ofte de andre bilister eller trafikken	s	False	1	2.140241861343384
+13	l	49	4	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/170.mp3	Brugerne kan henvende sig til vores afdeling			0	
+13	l	54	4	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/50.mp3	Han skal varsle hvornår han maler vores tag			0	
+13	l	59	4	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/241.mp3	Det var en politiker som havde formuleret forslaget	s	False	1	2.7747910022735596
+13	l	53	4	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/233.mp3	Der var mange passagerer der sov i lufthavnen	l	True	1	2.4582929611206055
+13	l	58	4	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/343.mp3	De beskrev hvad de havde ordnet ved knallerten	l	True	1	3.2091591358184814
+13	l	57	4	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/307.mp3	De havde valgt at inddrage alt personalet	l	True	1	1.882699966430664
+13	l	63	4	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/187.mp3	Hun mente at vi skulle variere spørgsmålene	s	False	1	1.2653610706329346
+13	l	72	5	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/67.mp3	De havde udsendt brevet til alle embedsmændene	s	False	1	0.7095639705657959
+13	l	77	5	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/292.mp3	Der er en kat der gemmer sig bag blomsterne	l	True	1	3.00370192527771
+13	l	71	5	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/312.mp3	Vi forudså at vi ville mærke en forbedring	s	False	1	3.79024600982666
+13	l	74	5	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/194.mp3	Borgmesteren tilbød os heldigvis et alternativ	l	True	1	2.6749300956726074
+13	l	78	5	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/330.mp3	Hun takkede igen sin bror for mobiltelefonen	l	True	1	2.5753049850463867
+13	l	79	5	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/299.mp3	Det er kun retten som kan dømme i sagen	s	False	1	1.6081130504608154
+13	l	70	5	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/277.mp3	I begyndelsen skjulte han kaninen på sit værelse	l	True	1	2.705641984939575
+13	l	69	5	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/182.mp3	Han var for hurtig da han planlagde turneringen	l	True	1	3.3347909450531006
+13	l	80	5	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/171.mp3	Det er et hold som kan vinde superligaen	s	False	1	1.9375970363616943
+13	l	76	5	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/136.mp3	Vi har forklaret hvordan man kan følge med i sagen	s	False	1	3.1775689125061035
+13	l	68	5	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/300.mp3	Vores magasin vil gerne trykke flere digte	s	False	1	2.2611491680145264
+13	l	67	5	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/119.mp3	På søndag skal vi nok fordele alle opgaverne	l	True	0	1.7687098979949951
+13	l	75	5	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/115.mp3	Hun var meget alvorlig mens retssagen foregik	s	False	1	3.7343480587005615
+13	l	66	5	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/30.mp3	Vi var trygge fordi min søster havde anbefalet stedet	s	False	0	0.5886259078979492
+13	l	73	5	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/49.mp3	Koen vil jo bare gerne varme sig i solen	l	True	1	2.1467740535736084
+13	l	65	5	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/349.mp3	Protesterne bredte sig hurtigt til hele byen	l	True	1	3.810225009918213
+13	l	86	6	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/166.mp3	I burde nok drøfte ordningen med en dommer	l	True	1	2.159998893737793
+13	l	84	6	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/17.mp3	En rådgiver havde netop oprettet den for et ægtepar	s	False	1	2.407529830932617
+13	l	96	6	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/123.mp3	Vi burde kende både sproget og kulturen	s	False	1	2.3875319957733154
+13	l	92	6	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/100.mp3	Det var forståeligt at anbefalingen imponerede køberen	s	False	1	2.296081066131592
+13	l	85	6	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/242.mp3	Han ville fremstille sine påstande i radioen	l	True	1	3.798703908920288
+13	l	91	6	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/88.mp3	Vores stykke tiltalte faktisk en seriøs instruktør	s	False	1	3.794816017150879
+13	l	87	6	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/36.mp3	Det bliver pasta som skal erstatte den sædvanlige ret	l	True	0	3.835610866546631
+13	l	82	6	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/161.mp3	I juli stod han selv for rengøringen i hjemmet	s	False	0	0.6150479316711426
+13	l	83	6	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/237.mp3	Det er helt tydeligt at vi kun fejrer vinderne			0	
+13	l	95	6	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/268.mp3	Han viste os hvordan man skal binde et tørklæde	l	True	0	2.3682949542999268
+13	l	81	6	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/275.mp3	De har afsløret hvem der designede møblerne	l	True	1	4.928224086761475
+13	l	94	6	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/289.mp3	Vi beklager at vi bankede på midt i udsendelsen	s	False	0	4.588948011398315
+13	l	90	6	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/193.mp3	Det er godt at de vil lytte til vores klager	l	True	1	1.9068961143493652
+13	l	93	6	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/151.mp3	Hver aften gentager han de samme replikker	l	True	1	4.091026067733765
+13	l	89	6	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/295.mp3	Vi har skrevet ned hvordan vi plejer at gøre	s	False	0	2.2528951168060303
+13	l	88	6	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/162.mp3	De måtte faktisk bære skrivebordet helt hen til skolen	s	False	1	0.42362093925476074
+13	l	101	7	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/249.mp3	Hun vil uddanne sig til betjent eller psykolog			0	
+13	l	109	7	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/270.mp3	I den her sæson må vi nok opgive håndbold	l	True	1	3.2544898986816406
+13	l	106	7	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/273.mp3	Der er en leder der tilbød os nogle forbedringer	l	True	1	1.9830899238586426
+13	l	97	7	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/283.mp3	Han var vågen da hans partner bankede på ruden	l	True	1	1.4823329448699951
+13	l	108	7	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/320.mp3	Den her vej leder jer direkte ind til centrum	l	True	0	3.8273189067840576
+13	l	104	7	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/34.mp3	Hendes chauffør gav hende en værdifuld ring			0	
+13	l	100	7	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/159.mp3	Jeg har forstået hvorfor han isolerede sit sommerhus	l	True	0	3.7797229290008545
+13	l	111	7	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/184.mp3	Det var klart at stolene tilhørte arbejdspladsen	s	False	1	2.1728620529174805
+13	l	110	7	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/148.mp3	Jeg uddannede mig til pædagog efter folkeskolen	l	True	1	2.651339054107666
+13	l	99	7	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/263.mp3	Han hævdede rent faktisk at han ejede tre lejligheder	l	True	0	2.132056951522827
+13	l	103	7	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/334.mp3	Der var en pige der havde pustet balloner op	s	False	1	1.1082019805908203
+13	l	102	7	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/245.mp3	De vil undersøge hvordan man kan forbedre reglerne	l	True	1	2.123995065689087
+13	l	112	7	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/201.mp3	Han havde tegnet blomster på alle maskinerne	s	False	1	1.3501288890838623
+13	l	105	7	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/23.mp3	Ledelsen opdagede hvem der havde repareret lampen	l	True	1	2.742626905441284
+13	l	107	7	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/239.mp3	Forhandleren fristede os med italiensk kaffe	l	True	0	2.4081931114196777
+13	l	98	7	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/160.mp3	Det er fint at ministeren kan inspirere landsholdet	s	False	0	1.9306919574737549
+13	l	125	8	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/132.mp3	Det var en amerikaner som havde glemt frugterne	l	True	1	1.6343739032745361
+13	l	128	8	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/315.mp3	Jeg er grundig når jeg skriver en annonce	s	False	1	1.9010248184204102
+13	l	117	8	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/352.mp3	Han vidste at de skulle grave længe efter skatten	l	True	1	2.6759679317474365
+13	l	120	8	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/186.mp3	Selskabet har faktisk publiceret otte artikler			0	
+13	l	122	8	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/83.mp3	Hun har ofte hældt en lille smule olie i sit hår			0	
+13	l	127	8	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/122.mp3	Det er en plan som kan fremme beskæftigelsen	s	False	1	2.3569188117980957
+13	l	115	8	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/217.mp3	I kan finde alle tallerkenerne bagerst i skabet	s	False	1	1.5031108856201172
+13	l	114	8	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/59.mp3	Det er interessant at turisterne må ryge i bussen	l	True	1	3.578449010848999
+13	l	121	8	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/177.mp3	I september skal vi nok standse byggeriet	l	True	1	2.229322910308838
+13	l	126	8	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/216.mp3	Vi var trygge selvom vi havde sparet på sikkerheden	l	True	1	3.192797899246216
+13	l	118	8	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/72.mp3	Prisen hænger næsten altid sammen med efterspørgslen	l	True	1	2.0810680389404297
+13	l	116	8	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/227.mp3	Det var praktisk at operationen foregik om vinteren	l	True	0	3.4774818420410156
+13	l	124	8	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/355.mp3	De burde rette deres interesse mod fortiden	s	False	1	1.226613998413086
+13	l	119	8	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/291.mp3	Man skal helst både rulle og folde dejen	s	False	1	3.4183359146118164
+13	l	123	8	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/267.mp3	Langt de fleste forandringer begynder i storbyerne	l	True	0	4.267508029937744
+13	l	113	8	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/56.mp3	Hun blev ansat fordi hun imponerede landstræneren	s	False	0	3.26098895072937
+13	l	134	9	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/247.mp3	Jeg ville ønske at vi kunne udskyde jubilæet	l	True	1	3.2326388359069824
+13	l	144	9	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/66.mp3	Det afhang af hvor de kunne anbringe bordene	s	False	1	2.101600170135498
+13	l	130	9	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/87.mp3	De er ivrige fordi en motorvej kan forbinde områderne	s	False	0	1.8982679843902588
+13	l	136	9	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/339.mp3	Det var politikerne som styrede debatten	l	True	0	3.158235788345337
+13	l	129	9	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/196.mp3	Det var hans synspunkter som tiltalte min veninde	s	False	0	0.31588292121887207
+13	l	135	9	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/28.mp3	De diskuterede både revolutionen og dens betydning	l	True	0	2.753926992416382
+13	l	142	9	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/38.mp3	Der er et tysk par der har budt på sommerhuset	l	True	1	2.447810173034668
+13	l	141	9	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/262.mp3	De indkøber for eksempel fødevarer til forbrugerne	l	True	1	3.066667079925537
+13	l	133	9	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/181.mp3	Der er en landmand der uddeler gratis æbler	l	True	1	1.7750270366668701
+13	l	132	9	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/97.mp3	Jeg er ansvarlig imens firmaet undersøger kontrakten	s	False	1	3.6201670169830322
+13	l	138	9	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/284.mp3	De havde allerede hængt hjerter i vinduerne	l	True	1	2.9920599460601807
+13	l	137	9	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/251.mp3	Han lærte hvordan man kan indrette sin hverdag	l	True	1	2.6116409301757812
+13	l	143	9	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/329.mp3	I næste runde kan de kvalificere sig til superligaen	s	False	1	1.2989470958709717
+13	l	131	9	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/156.mp3	Der var flere lande der søgte en aftale	s	False	1	4.020173072814941
+13	l	139	9	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/282.mp3	Der var en læge der svarede på indlægget	s	False	1	3.3607430458068848
+13	l	140	9	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/78.mp3	Han var lettet fordi de havde underskrevet kontrakten	s	False	1	3.5958268642425537
+13	l	149	10	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/112.mp3	Det var værten som pludselig forlod lejligheden	l	True	1	3.621657133102417
+13	l	155	10	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/43.mp3	I november modtog vi en spændende ansøgning	s	False	1	1.547670841217041
+13	l	156	10	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/138.mp3	Efter ferien kan vi rette vores fokus mod fremtiden	l	True	0	4.694422960281372
+13	l	158	10	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/46.mp3	Jeg foretrækker altid fred og ro på min ferie	l	True	1	1.975964069366455
+13	l	150	10	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/197.mp3	Der er en skuespiller der henviser til min hjemmeside	l	True	1	2.4227099418640137
+13	l	160	10	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/99.mp3	Vi fornemmede hvem der kunne bruge mere maling	s	False	1	4.5667338371276855
+13	l	151	10	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/185.mp3	I morgen vil de åbenbart forstærke taget	s	False	1	0.8350582122802734
+13	l	154	10	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/340.mp3	Hun træner især sin mave og sine arme	l	True	1	1.6651079654693604
+13	l	159	10	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/98.mp3	Kunstneren havde virkelig boet midt på en mark	s	False	1	2.752995014190674
+13	l	153	10	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/178.mp3	Deres indsats sikrede dem et nyt mandat	l	True	1	3.1047191619873047
+13	l	148	10	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/165.mp3	Der er et par der har udarbejdet nogle retningslinjer	s	False	1	3.39731502532959
+13	l	147	10	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/234.mp3	Han var tit glad når han uddelte breve	l	True	0	2.5660579204559326
+13	l	152	10	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/260.mp3	Det var fornuftigt at sportsdirektøren indgik et forlig	s	False	1	4.390175104141235
+13	l	146	10	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/229.mp3	Vores kaptajn præsenterede mig for ambassadøren			0	
+13	l	157	10	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/145.mp3	Hun har besluttet hvordan vi skal sænke niveauet	l	True	1	3.7635889053344727
+13	l	145	10	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/91.mp3	På den egn koger man typisk ænderne i vin	s	False	0	0.3873789310455322
+13	l	163	11	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/84.mp3	Vi konkluderede at vi burde begynde madlavningen	s	False	1	2.6207211017608643
+13	l	161	11	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/214.mp3	Det vil enten begejstre eller irritere køberne	s	False	0	3.10834002494812
+13	l	169	11	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/155.mp3	Hun kan godt fremstå lidt kølig eller formel i starten	l	True	1	1.9653899669647217
+13	l	175	11	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/319.mp3	I vores kvarter lukker vi nærmest aldrig dørene	s	False	1	1.947019100189209
+13	l	172	11	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/337.mp3	Vi skal bære alle kasserne op på femte sal	l	True	0	2.1757681369781494
+13	l	174	11	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/179.mp3	Jeg forventer at de renser cyklerne inden etapen	l	True	1	3.745455026626587
+13	l	176	11	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/125.mp3	Vi er optimistiske selvom vores anfører er stoppet	s	False	1	1.7963790893554688
+13	l	164	11	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/21.mp3	Der er banker der udbetaler renter hvert år	s	False	1	2.804298162460327
+13	l	171	11	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/103.mp3	Vi må antage at de vil udarbejde en rapport	l	True	0	1.7743170261383057
+13	l	165	11	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/276.mp3	Det var klogt at han udnyttede sine muligheder	l	True	1	1.909593105316162
+13	l	168	11	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/167.mp3	Han indrømmede at han måtte udsætte arrangementet	l	True	0	1.5747649669647217
+13	l	166	11	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/164.mp3	Han havde gennemstegt og krydret bøfferne	l	True	1	2.283010959625244
+13	l	167	11	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/108.mp3	Det er godt at bestyrelsen overtog kontrollen	s	False	1	1.0263769626617432
+13	l	162	11	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/26.mp3	Du registrerede vel at vi anvendte alle dine materialer	s	False	0	1.9830079078674316
+13	l	173	11	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/35.mp3	Jeg vil tilføje at han har offentliggjort den her artikel	l	True	1	2.26541805267334
+13	l	170	11	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/191.mp3	Vi vil først spørge vores nabo om ændringerne	l	True	1	3.097446918487549
+13	l	178	12	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/285.mp3	Vi vil nævne hvorfor vi udleverer dokumenterne	s	False	0	1.0194740295410156
+13	l	186	12	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/358.mp3	Hun kom både til en udstilling og til en premiere	l	True	1	2.8703250885009766
+13	l	185	12	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/257.mp3	Der er ret mange amerikanere der ejer en gård	l	True	1	2.5434350967407227
+13	l	190	12	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/19.mp3	Det var vores rektor som var nået frem før halvlegen	l	True	1	3.3629820346832275
+13	l	191	12	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/134.mp3	Hun var meget kreativ da hun indrettede sit kontor	l	True	0	2.6704158782958984
+13	l	182	12	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/133.mp3	Der er mange følelser der minder om kærlighed	s	False	0	4.020370006561279
+13	l	184	12	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/135.mp3	Min far havde faktisk allerede iført sig dragten	s	False	1	3.2428500652313232
+13	l	187	12	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/40.mp3	Det her nummer overraskede os under koncerten	l	True	0	3.300835132598877
+13	l	177	12	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/45.mp3	Det var vores bus som havde passeret grænsen	s	False	0	2.818344831466675
+13	l	180	12	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/304.mp3	Det er meget vigtigt at de deler den information	s	False	1	3.664191961288452
+13	l	189	12	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/146.mp3	Det er rigtigt at kongressen vil påtage sig projektet	l	True	1	1.8790488243103027
+13	l	181	12	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/11.mp3	Der var et marked der lå på det grønne område	l	True	1	3.3103411197662354
+13	l	179	12	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/306.mp3	Vi kan skræddersy en plan til jeres virksomhed	s	False	1	2.0571398735046387
+13	l	183	12	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/271.mp3	Det var en tid som prægede vores generation	s	False	1	4.3750269412994385
+13	l	192	12	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/73.mp3	Jeg bestemte hvad vi skulle lege sidste lørdag	l	True	0	2.0464930534362793
+13	l	188	12	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/344.mp3	Det var sjovt at hesten vendte sig mod en dame	l	True	0	3.905524969100952
+13	l	197	13	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/68.mp3	Han argumenterede for at vi skulle udgive en tegneserie	s	False	0	4.427678823471069
+13	l	194	13	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/121.mp3	De påpeger at de har orienteret deres købere	s	False	0	0.5877270698547363
+13	l	196	13	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/252.mp3	Næste år vil jeg gerne fortsætte som formand	l	True	0	4.743864059448242
+13	l	201	13	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/77.mp3	Det er en sejr som virkelig kan forene vores by	l	True	1	2.2964229583740234
+13	l	203	13	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/347.mp3	De gentog at man ikke må pille ved bilerne	s	False	1	2.651093006134033
+13	l	202	13	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/346.mp3	Vi skal fordele alt udstyret blandt deltagerne	l	True	1	4.599683046340942
+13	l	193	13	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/258.mp3	Mit barnebarn gled frem og tilbage på det glatte gulv			0	
+13	l	198	13	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/350.mp3	Der var et krydderi der forstærkede smagen	s	False	0	4.2318480014801025
+13	l	206	13	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/288.mp3	Vi overlod selvfølgelig alle detaljerne til fagfolk	l	True	1	2.4281749725341797
+13	l	195	13	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/81.mp3	Det er korrekt at jorden bevæger sig gennem rummet	s	False	1	0.3555879592895508
+13	l	200	13	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/311.mp3	De ville flytte al bagagen ned til stranden	s	False	1	2.8237180709838867
+13	l	207	13	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/188.mp3	Hun dukkede pludselig op med et glas og en sodavand	s	False	1	4.986215114593506
+13	l	208	13	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/228.mp3	I februar drømmer vi ofte om solskin og ferie	s	False	1	1.2798130512237549
+13	l	205	13	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/41.mp3	De har selv valgt hvem der skal designe huset	s	False	0	4.329624891281128
+13	l	204	13	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/82.mp3	Under festen smed en herre sin hat op i luften	s	False	1	2.8968358039855957
+13	l	199	13	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/131.mp3	De omtalte heldigvis at vi har øget produktionen	s	False	1	1.1057112216949463
+13	l	219	14	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/321.mp3	Vi risikerer at de vil kontrollere vores regnskab	s	False	1	2.0956170558929443
+13	l	224	14	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/92.mp3	Deres rådgiver overbeviste os på fem minutter	s	False	1	1.149444818496704
+13	l	216	14	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/168.mp3	Det var mærkeligt at alle stjernerne lød så almindelige	s	False	1	2.1194608211517334
+13	l	222	14	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/15.mp3	Det er naturligt at ægteskabet former vores tilværelse	l	True	1	2.6261370182037354
+13	l	210	14	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/169.mp3	Hver eneste dag løfter de en hel masse kasser	s	False	0	1.5023541450500488
+13	l	218	14	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/325.mp3	Hun var meget opmærksom når hun kogte pasta	l	True	1	2.833103895187378
+13	l	212	14	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/211.mp3	På mandag kan vi svare på din henvendelse	s	False	1	1.2136719226837158
+13	l	211	14	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/61.mp3	Min mand råbte et eller andet til maleren	s	False	1	1.4891009330749512
+13	l	221	14	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/342.mp3	Hun var usædvanlig fordi hun godt kunne lide regnvejr	l	True	1	3.8943629264831543
+13	l	213	14	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/290.mp3	Det var en af sangerne som forsvandt i pausen	l	True	1	3.5752367973327637
+13	l	215	14	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/79.mp3	Min kollega glemte sin jakke på biblioteket	s	False	1	1.4368610382080078
+13	l	223	14	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/31.mp3	Det her brød passer faktisk meget fint til salaten	l	True	0	2.3155629634857178
+13	l	220	14	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/176.mp3	Det er flot at det her tilbud overhovedet eksisterer	s	False	1	3.5746519565582275
+13	l	209	14	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/10.mp3	Han undrede sig over deres fantasi og deres mod	s	False	0	1.130890130996704
+13	l	214	14	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/199.mp3	Der var en gruppe der straks forlod biografen	s	False	0	3.1627979278564453
+13	l	217	14	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/190.mp3	Hun er stolt fordi vi reklamerer for hendes galleri	l	True	1	3.3283779621124268
+13	l	226	15	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/175.mp3	Vi styrer selv hvordan vi foretager målingerne	s	False	0	0.8157529830932617
+13	l	227	15	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/221.mp3	Jeg har lige købt en bog til min kammerat	s	False	1	2.859311103820801
+13	l	228	15	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/328.mp3	Det var hemmeligt at vi havde optaget en film	s	False	1	1.237527847290039
+13	l	233	15	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/213.mp3	De hævder at hun altid overholder loven	l	True	1	2.527594804763794
+13	l	236	15	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/220.mp3	I marts giftede hun sig med en advokat	s	False	1	2.0497000217437744
+13	l	231	15	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/322.mp3	Det var det lave tryk som forårsagede stormen			0	
+13	l	229	15	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/16.mp3	For tiden fotograferer hun mest sygeplejersker	l	True	1	3.7384560108184814
+13	l	240	15	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/326.mp3	Museet befinder sig i en park tæt ved søen	s	False	1	4.0557169914245605
+13	l	234	15	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/341.mp3	Der er få kommuner der vil skærpe kontrollen	s	False	0	3.9597890377044678
+13	l	239	15	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/235.mp3	De har åbnet et plejehjem på min vej	s	False	1	4.377708911895752
+13	l	232	15	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/124.mp3	Der var en overlæge der smilede til min kusine	s	False	1	2.3504409790039062
+13	l	225	15	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/208.mp3	En eller anden journalist ventede på mig i køkkenet	s	False	0	0.3211479187011719
+13	l	230	15	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/203.mp3	I aften skal jeg optræde med mit orkester	s	False	0	1.787118911743164
+13	l	235	15	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/354.mp3	I anden halvleg skal vi satse mere på angreb	l	True	0	2.7560818195343018
+13	l	238	15	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/206.mp3	Han smilede og lo altid ad deres vittigheder	l	True	1	2.5631608963012695
+13	l	237	15	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/225.mp3	Der er bare nogle argumenter der vejer tungere	l	True	1	2.838249921798706
+13	l	247	16	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/20.mp3	Lastbilerne larmede og støjede tæt ved vores hjem	l	True	0	3.174875020980835
+13	l	253	16	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/226.mp3	Deres samtaler drejede sig typisk kun om sport	l	True	1	2.7590889930725098
+13	l	244	16	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/230.mp3	Hun har tilladt at vi ryger på vores kontor	s	False	1	0.32097697257995605
+13	l	248	16	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/360.mp3	Hun var populær fordi hun ville hæve niveauet	s	False	1	4.179721117019653
+13	l	255	16	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/142.mp3	De har muligvis skadet enten taget eller vinduerne	s	False	1	4.843760967254639
+13	l	241	16	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/205.mp3	Hun gentog at hun gerne ville forberede vidnet			0	
+13	l	251	16	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/256.mp3	Han tiltrak bare mere arbejde og flere kunder	s	False	1	4.620373964309692
+13	l	246	16	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/65.mp3	Dagbladene beskæftiger sig med situationen i udlandet	s	False	0	1.457165002822876
+13	l	254	16	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/286.mp3	Det er sandt at jeg beundrer mine kollegaer	l	True	1	2.015101194381714
+13	l	245	16	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/359.mp3	Der er mange økonomer der snakker om pension	s	False	0	3.829723834991455
+13	l	250	16	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/95.mp3	Han takkede både for forestillingen og for omgangen	l	True	1	2.968748092651367
+13	l	242	16	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/353.mp3	Det er romantisk at han giftede sig med sin sygeplejerske	l	True	1	2.8683979511260986
+13	l	252	16	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/127.mp3	Jeg har sagt hvad han skal øve sig på inden forestillingen	s	False	1	2.166386842727661
+13	l	249	16	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/180.mp3	Han havde fortjent både gevinsten og gaverne	l	True	1	4.698096990585327
+13	l	243	16	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/357.mp3	Det var bestyrelsen som havde godkendt projektet	s	False	1	4.48307991027832
+13	l	256	16	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/141.mp3	Det er kun pressen som bruger meningsmålingen	s	False	1	2.3210830688476562
+13	l	261	17	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/279.mp3	De fremhæver at de respekterer vores værdier	s	False	0	2.4525699615478516
+13	l	257	17	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/104.mp3	Det er en teknisk fejl som har afbrudt showet	s	False	0	2.895911931991577
+13	l	268	17	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/218.mp3	De vil meddele hvornår de tæller stemmerne	s	False	1	1.2080519199371338
+13	l	262	17	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/89.mp3	Han har også lært hvordan man driver forretning	s	False	0	0.3614840507507324
+13	l	270	17	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/62.mp3	Det var en titel som afspejlede hendes succes			0	
+13	l	263	17	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/63.mp3	De sammenlignede materialet med beton og stål	l	True	0	2.7212040424346924
+13	l	266	17	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/94.mp3	Det var en sønderjysk pige som scorede målet	l	True	1	1.9716041088104248
+13	l	267	17	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/309.mp3	Han forsøger at skabe et netværk og en portefølje	s	False	1	3.981084108352661
+13	l	272	17	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/232.mp3	Han har både drevet et flyselskab og et hotel	s	False	1	2.1418051719665527
+13	l	269	17	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/219.mp3	Det er muligt at tegningerne virker ret enkle	s	False	0	2.4577178955078125
+13	l	265	17	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/323.mp3	Han har tjent og videregivet en hel masse penge	l	True	1	1.9998691082000732
+13	l	271	17	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/238.mp3	I går fungerede radioen kun om aftenen	s	False	1	1.4250950813293457
+13	l	258	17	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/189.mp3	Der er ret mange dansere der går til badminton	s	False	0	1.3280651569366455
+13	l	264	17	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/210.mp3	Det var svært for ham at parkere vognen	s	False	1	0.9081778526306152
+13	l	259	17	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/183.mp3	Min onkel arbejder stadigvæk på et landbrug	s	False	1	1.6427600383758545
+13	l	260	17	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/243.mp3	Vi er kendte fordi vi har forandret branchen	s	False	1	0.8117361068725586
+13	l	279	18	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/139.mp3	Det vil medføre en fordel for hele samfundet	s	False	1	1.2337841987609863
+13	l	281	18	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/200.mp3	Jeg var færdig da jeg nåede til den femte kilometer	l	True	1	3.512270212173462
+13	l	280	18	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/202.mp3	Hun forklarer hvordan vi skal binde buketterne	s	False	1	2.260964870452881
+13	l	284	18	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/333.mp3	Han reddede både sin søn og ven i sikkerhed	s	False	1	1.9057190418243408
+13	l	276	18	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/356.mp3	Hun ønskede egentlig at de ville renovere teateret	s	False	1	1.5770609378814697
+13	l	277	18	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/332.mp3	Det er dit orkester som skal underholde pensionisterne	s	False	0	1.6144320964813232
+13	l	288	18	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/253.mp3	Maleriet kostede os kun et mindre beløb	s	False	1	1.7003109455108643
+13	l	286	18	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/32.mp3	Det er glædeligt at flertallet kan påvirke samfundet	l	True	1	2.825118064880371
+13	l	278	18	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/22.mp3	I bliver rige hvis efterspørgslen pludselig stiger	l	True	1	2.328821897506714
+13	l	275	18	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/90.mp3	Det er tydeligt at pressen vil foretrække en sejr	s	False	1	0.6575241088867188
+13	l	282	18	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/266.mp3	De var meget ivrige fordi vi stemte på deres idé	l	True	1	3.2824759483337402
+13	l	287	18	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/39.mp3	De var kendte før teateret hævede niveauet	s	False	1	1.748492956161499
+13	l	274	18	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/174.mp3	Han har endelig fundet glæden i hverdagen	s	False	0	1.204267978668213
+13	l	283	18	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/110.mp3	Herrerne havde fulgt os helt hen til landsbyen	s	False	1	1.753622055053711
+13	l	273	18	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/313.mp3	Det er et lys som kan brænde i tre døgn	s	False	0	1.0170369148254395
+13	l	285	18	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/42.mp3	Det var smart at pigerne arrangerede min fødselsdag	l	True	1	2.4853250980377197
+13	l	289	19	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/27.mp3	Det er vejret som næsten har ødelagt vores forsøg	s	False	0	1.3251218795776367
+13	l	303	19	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/305.mp3	Efter skolen begyndte han vistnok på gymnasiet	s	False	1	4.891174077987671
+13	l	302	19	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/327.mp3	Han har indset hvor afgørende det er at forhandle	l	True	1	2.3885838985443115
+13	l	292	19	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/128.mp3	Det er unikt at en bog kan udløse så meget glæde	s	False	1	0.3353710174560547
+13	l	294	19	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/345.mp3	I februar skal jeg optræde med mit band	l	True	1	2.36830997467041
+13	l	300	19	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/76.mp3	Han opmuntrede os til at smage chokoladen	s	False	1	2.0382580757141113
+13	l	301	19	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/254.mp3	Hun har foreslået at vi også takker borgerne	l	True	1	1.7457940578460693
+13	l	299	19	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/130.mp3	Han udviste altid respekt for sine modstandere	l	True	0	3.836440086364746
+13	l	298	19	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/236.mp3	Hun forstår hvorfor man skal inddrage børnene			0	
+13	l	293	19	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/274.mp3	Hun er sød selvom jeg parkerede på hendes plads	s	False	0	2.2471201419830322
+13	l	296	19	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/85.mp3	Det var en scene som instruktøren havde foreslået	s	False	1	0.7959952354431152
+13	l	295	19	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/106.mp3	Der var nogle forskere der blandede sig i debatten	s	False	1	2.301161050796509
+13	l	297	19	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/70.mp3	Der er mange bilister der godt kan håndtere tæt trafik	s	False	0	2.264512062072754
+13	l	290	19	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/195.mp3	De har afvist at de vil uddele flere biler lige nu	s	False	0	1.003767967224121
+13	l	291	19	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/55.mp3	Der er en elev der tit smiler til vores rektor	s	False	1	1.4230010509490967
+13	l	304	19	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/318.mp3	Det er forståeligt at hun avancerede så hurtigt i graderne	s	False	1	1.269881010055542
+13	l	317	20	13	4	tale	True	/home/kogniuser/Desktop/Run/audio/tale/281.mp3	Hun genkendte både musikken og teksten	s	False	0	1.575098991394043
+13	l	309	20	5	2	tale	True	/home/kogniuser/Desktop/Run/audio/tale/207.mp3	De er grundige når de behandler et lovforslag	l	True	1	1.555100917816162
+13	l	316	20	12	3	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/255.mp3	Det var et maleri som skulle forestille hendes datter	s	False	1	1.3524141311645508
+13	l	313	20	9	3	tale	True	/home/kogniuser/Desktop/Run/audio/tale/64.mp3	Han er kendt selvom han kun tager sære roller	l	True	1	4.354434013366699
+13	l	319	20	15	4	tale	False	/home/kogniuser/Desktop/Run/audio/tale/163.mp3	Det var en fabrik som ville begrænse sit forbrug	s	False	1	0.9504251480102539
+13	l	311	20	7	2	tale	False	/home/kogniuser/Desktop/Run/audio/tale/204.mp3	Den her tegnestue har designet vores bibliotek	l	True	0	2.453022003173828
+13	l	306	20	2	1	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/12.mp3	Det er dejligt hvis fonden gerne vil støtte byggeriet	s	False	0	1.08896803855896
+13	l	310	20	6	2	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/301.mp3	Der var et skib der landede i en jysk havn	l	True	1	3.1906850337982178
+13	l	315	20	11	3	tale	False	/home/kogniuser/Desktop/Run/audio/tale/109.mp3	Hver måned afsætter de tyve kilo gulerødder	s	False	1	3.703141927719116
+13	l	305	20	1	1	tale	True	/home/kogniuser/Desktop/Run/audio/tale/294.mp3	De burde fjerne de der figurer fra vores park	s	False	0	1.559074878692627
+13	l	312	20	8	2	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/75.mp3	På fredag skal vi køre ned til et billigt hotel	s	False	1	1.8309910297393799
+13	l	314	20	10	3	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/153.mp3	Vi vil gerne fejre at vi skal på ferie i morgen	l	True	1	1.8956351280212402
+13	l	318	20	14	4	hvisket	True	/home/kogniuser/Desktop/Run/audio/hvisket/280.mp3	Det er vores blad som skal udpege vinderen	l	True	1	3.1638081073760986
+13	l	320	20	16	4	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/317.mp3	Han nævnte hvem der havde opdaget vores problem	s	False	1	1.5691249370574951
+13	l	308	20	4	1	hvisket	False	/home/kogniuser/Desktop/Run/audio/hvisket/192.mp3	Jeg kan selv vælge hvem der skal styre mit firma	s	False	1	0.4857940673828125
+13	l	307	20	3	1	tale	False	/home/kogniuser/Desktop/Run/audio/tale/37.mp3	Dyrlægen kiggede netop på dens stærke ben	s	False	1	0.3070039749145508

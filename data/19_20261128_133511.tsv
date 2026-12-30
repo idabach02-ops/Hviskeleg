@@ -1,0 +1,321 @@
+deltager	ja_tast	trial	block	condition	volume	stemme	congruent	sample	probe	tast	svar	korrekt	rt
+19	l	5	1	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/288.mp3	Vi overlod selvfølgelig alle detaljerne til fagfolk	s	False	0	3.733274247000736
+19	l	14	1	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/16.mp3	For tiden fotograferer hun mest sygeplejersker	l	True	1	1.8732240089993866
+19	l	11	1	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/60.mp3	I december lukkede de endelig stationen	l	True	0	1.2953093649994116
+19	l	15	1	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/98.mp3	Kunstneren havde virkelig boet midt på en mark	s	False	1	4.1162962569997035
+19	l	12	1	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/164.mp3	Han havde gennemstegt og krydret pølserne	s	False	1	3.2296745700004976
+19	l	10	1	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/267.mp3	Langt de fleste forandringer sker i storbyerne	l	True	1	1.5314185990009719
+19	l	3	1	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/159.mp3	Jeg har forstået hvorfor han isolerede sit sommerhus	s	False	1	1.5431876509992435
+19	l	2	1	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/203.mp3	I aften skal jeg optræde med mit orkester	s	False	0	1.6334025400010432
+19	l	16	1	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/356.mp3	Hun ønskede egentlig at de ville renovere teateret	s	False	1	2.262209227999847
+19	l	1	1	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/48.mp3	Hun bliver ret begejstret når hun griber bolden	l	True	1	2.0634309750003013
+19	l	8	1	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/62.mp3	Det var en pris som afspejlede hendes succes	s	False	1	2.625461114001155
+19	l	13	1	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/24.mp3	Det var rigtigt at familierne gerne måtte leje en bolig	l	True	1	1.6164602379994903
+19	l	4	1	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/110.mp3	Herrerne havde fulgt os helt hen til landsbyen	s	False	1	0.2967742979999457
+19	l	7	1	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/357.mp3	Det var bestyrelsen som havde godkendt projektet	s	False	1	1.5857322800002294
+19	l	6	1	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/25.mp3	Under de omstændigheder vil vi gerne arbejde på skibet	l	True	1	2.615908006999234
+19	l	9	1	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/161.mp3	I juli stod han selv for rengøringen i hjemmet	l	True	1	2.299504679000165
+19	l	26	2	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/303.mp3	Hun vil vise os hvordan hun angreb problemet	l	True	1	1.579566808999516
+19	l	18	2	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/143.mp3	Der var en komponist der virkelig begejstrede kritikerne	s	False	0	2.5574643529998866
+19	l	29	2	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/295.mp3	Vi har skrevet ned hvordan vi plejer at gøre	l	True	1	1.9860764080003719
+19	l	31	2	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/240.mp3	Hun synes at jeg skal blande mig i diskussionerne	s	False	1	1.6780244869987655
+19	l	32	2	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/132.mp3	Det var en englænder som havde glemt frugterne	s	False	1	1.5567539719995693
+19	l	19	2	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/192.mp3	Jeg kan selv vælge hvem der skal styre mit firma	s	False	1	2.2010404060001747
+19	l	25	2	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/336.mp3	Det er skønt at I vil overholde vores aftale	l	True	1	1.3570033190007962
+19	l	22	2	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/326.mp3	Museet befinder sig i en skov tæt ved søen	l	True	1	1.5137176799998997
+19	l	23	2	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/226.mp3	Deres samtaler drejede sig typisk kun om musik	s	False	1	2.6744093480010633
+19	l	20	2	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/318.mp3	Det er forståeligt at hun avancerede så hurtigt i graderne	l	True	0	2.5613461310003913
+19	l	30	2	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/271.mp3	Det var en periode som prægede vores generation	l	True	1	2.8682133139991492
+19	l	27	2	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/246.mp3	Det var ærgerligt at jeg stadig sad på den post	s	False	1	1.035779577001449
+19	l	28	2	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/345.mp3	I februar skal jeg spille med mit band	s	False	1	1.9165880560012738
+19	l	17	2	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/176.mp3	Det er flot at det her initiativ overhovedet eksisterer	s	False	0	1.930385933999787
+19	l	21	2	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/317.mp3	Han nævnte hvem der havde løst vores problem	s	False	0	2.775007234000441
+19	l	24	2	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/120.mp3	Hun kunne selvfølgelig forvandle mælk til ost	s	False	1	3.453291519001141
+19	l	43	3	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/282.mp3	Der var en læge der svarede på indlægget	s	False	1	1.7188118650010438
+19	l	35	3	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/117.mp3	De så hvordan han flyttede sig med bolden	l	True	0	2.761114496001028
+19	l	39	3	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/40.mp3	Det her nummer overraskede os under koncerten	s	False	1	2.3308012719990074
+19	l	36	3	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/38.mp3	Der er et tysk par der har budt på villaen	s	False	1	1.550730814000417
+19	l	33	3	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/342.mp3	Hun var usædvanlig fordi hun godt kunne lide regnvejr	s	False	0	1.838755556000251
+19	l	34	3	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/71.mp3	Hun bliver dygtig hvis hun træner hver eftermiddag	l	True	1	1.568425252000452
+19	l	48	3	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/171.mp3	Det er et hold som kan vinde superligaen	s	False	1	1.5762395879992255
+19	l	45	3	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/191.mp3	Vi vil først spørge vores nabo om ændringerne	l	True	1	2.4751392819998728
+19	l	44	3	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/153.mp3	Vi vil gerne fejre at vi skal på udflugt i morgen	s	False	1	2.647378405001291
+19	l	41	3	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/260.mp3	Det var klogt at sportsdirektøren indgik et forlig	l	True	1	3.271275355000398
+19	l	38	3	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/188.mp3	Hun dukkede pludselig op med et glas og en øl	l	True	1	2.1097011720012233
+19	l	47	3	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/107.mp3	De bager faktisk kun småkager omkring jul	s	False	1	1.8767384230013704
+19	l	37	3	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/121.mp3	De påpeger at de har orienteret deres købere	s	False	0	2.3860934940003062
+19	l	42	3	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/235.mp3	De har åbnet et plejehjem på min gade	l	True	1	1.9006255220010644
+19	l	46	3	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/277.mp3	I begyndelsen skjulte han kaninen på sit værelse	l	True	1	1.954412527000386
+19	l	40	3	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/111.mp3	Han ønsker at vi efterlader vores halvdel på øen	s	False	1	1.132368217999101
+19	l	56	4	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/213.mp3	De hævder at hun altid overholder reglerne	s	False	1	2.974551582999993
+19	l	57	4	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/72.mp3	Prisen hænger næsten altid sammen med efterspørgslen	l	True	1	2.404855767999834
+19	l	62	4	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/262.mp3	De indkøber for eksempel fødevarer til forbrugerne	l	True	1	2.749525118000747
+19	l	50	4	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/149.mp3	Ugebladet citerede ham for den bemærkning	s	False	0	0.5254406239982927
+19	l	53	4	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/245.mp3	De vil undersøge hvordan man kan forbedre reglerne	l	True	1	1.6801377560004767
+19	l	60	4	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/175.mp3	Vi bestemmer selv hvordan vi foretager målingerne	s	False	1	1.0568574449989683
+19	l	52	4	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/337.mp3	Vi skal bære alle kasserne op på femte sal	s	False	1	1.7022505210006784
+19	l	64	4	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/31.mp3	Det her brød passer faktisk meget fint til salaten	s	False	1	2.369550278999668
+19	l	63	4	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/273.mp3	Der er en leder der lovede os nogle forbedringer	s	False	1	1.0452043799996318
+19	l	59	4	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/194.mp3	Kommunen tilbød os heldigvis et alternativ	s	False	1	0.7800914469989948
+19	l	55	4	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/206.mp3	Han smilede og lo altid ad deres historier	s	False	1	2.141966499000773
+19	l	49	4	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/252.mp3	Næste år vil jeg gerne fortsætte som ordfører	s	False	0	2.018345683998632
+19	l	58	4	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/316.mp3	Hun har mødt vedkommende i hemmelighed	l	True	1	2.0889905620006175
+19	l	51	4	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/162.mp3	De måtte faktisk bære skrivebordet helt hen til skolen	s	False	1	2.3754199400009384
+19	l	54	4	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/201.mp3	Han havde tegnet ansigter på alle maskinerne	l	True	1	2.1954519980008627
+19	l	61	4	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/81.mp3	Det er korrekt at månen bevæger sig gennem rummet	l	True	1	2.028127281999332
+19	l	70	5	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/251.mp3	Han lærte hvordan man kan indrette sin hverdag	l	True	1	2.751324869999735
+19	l	66	5	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/119.mp3	På søndag skal vi nok fordele alle rollerne	s	False	0	2.40368630300145
+19	l	71	5	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/353.mp3	Det er romantisk at han giftede sig med sin nabo	s	False	1	3.193733152000277
+19	l	79	5	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/315.mp3	Jeg er grundig når jeg skriver en annonce	s	False	1	1.2989305600003718
+19	l	78	5	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/142.mp3	De har muligvis skadet enten taget eller dørene	l	True	1	2.336787207999805
+19	l	76	5	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/20.mp3	Lastbilerne larmede og støjede tæt ved vores hjem			0	
+19	l	65	5	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/133.mp3	Der er mange følelser der minder om kærlighed	s	False	0	1.5103261479998764
+19	l	69	5	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/145.mp3	Hun har besluttet hvordan vi skal sænke niveauet	l	True	1	4.030855151999276
+19	l	74	5	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/220.mp3	I marts giftede hun sig med en overlæge	l	True	1	2.3397999220014754
+19	l	77	5	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/355.mp3	De burde rette deres opmærksomhed mod fortiden	l	True	1	2.7464414529986243
+19	l	67	5	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/286.mp3	Det er sandt at jeg respekterer mine kollegaer	l	True	0	1.6649835150001309
+19	l	73	5	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/165.mp3	Der er et par der har udarbejdet nogle huskeregler	l	True	1	3.1482817960004468
+19	l	68	5	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/112.mp3	Det var gæsten som pludselig forlod lejligheden	s	False	1	1.233215043999735
+19	l	80	5	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/217.mp3	I kan finde alle tallerkenerne bagerst i skabet	s	False	1	1.1556745350007986
+19	l	72	5	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/64.mp3	Han er populær selvom han kun tager sære roller	s	False	1	0.903922777999469
+19	l	75	5	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/106.mp3	Der var nogle forskere der blandede sig i debatten	s	False	1	2.799026843998945
+19	l	86	6	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/166.mp3	I burde nok drøfte ordningen med en dommer	l	True	1	2.257559162999314
+19	l	83	6	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/205.mp3	Hun sagde at hun gerne ville forberede vidnet	s	False	1	1.7760369759998866
+19	l	91	6	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/135.mp3	Min far havde faktisk allerede iført sig dragten	s	False	1	1.6747054269999353
+19	l	82	6	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/334.mp3	Der var en dreng der havde pustet balloner op	l	True	1	2.310195563999514
+19	l	89	6	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/197.mp3	Der er en skuespiller der henviser til min hjemmeside	l	True	1	1.9936362280004687
+19	l	85	6	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/168.mp3	Det var sært at alle stjernerne lød så almindelige	s	False	0	2.1572758160000376
+19	l	94	6	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/322.mp3	Det var det lave tryk som skabte stormen	l	True	1	2.2150344500005303
+19	l	84	6	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/89.mp3	Han har også lært hvordan man driver virksomhed	s	False	1	3.5224945949994435
+19	l	95	6	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/113.mp3	Han iagttager ofte de andre bilister eller trafikken	s	False	1	1.0957735789997969
+19	l	88	6	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/74.mp3	Det var meget væsentligt at bandet kunne spille i takt	s	False	1	1.0086371340003097
+19	l	81	6	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/152.mp3	En konsulent har hjulpet hende med statistikken	s	False	0	3.2055779799993616
+19	l	90	6	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/46.mp3	Jeg foretrækker altid fred og ro på min ferie	l	True	1	2.0890384699996503
+19	l	87	6	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/146.mp3	Det er rigtigt at kongressen vil påtage sig opgaven	s	False	1	1.6369472900005348
+19	l	92	6	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/95.mp3	Han takkede både for koncerten og for omgangen	s	False	1	4.191206329000124
+19	l	96	6	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/294.mp3	De burde fjerne de der skilte fra vores park	s	False	1	1.6321452560005127
+19	l	93	6	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/66.mp3	Det afhang af hvor de kunne anbringe stolene	l	True	1	2.536683213998913
+19	l	103	7	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/139.mp3	Det vil medføre en fordel for hele samfundet	l	True	0	2.535679706999872
+19	l	106	7	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/33.mp3	Af princip lukker de ned for faglige diskussioner	l	True	1	1.9378039299990633
+19	l	101	7	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/43.mp3	I oktober modtog vi en spændende ansøgning	l	True	1	2.2061035810002068
+19	l	110	7	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/82.mp3	Under dansen smed en herre sin hat op i luften	l	True	1	1.8231031320010516
+19	l	98	7	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/224.mp3	Deres udspil fristede både mig og min chef	s	False	0	2.0911929800004145
+19	l	102	7	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/312.mp3	Vi forudså at vi ville opnå en forbedring	l	True	1	3.0379487949994655
+19	l	97	7	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/155.mp3	Hun kan godt fremstå lidt kølig eller formel i starten	l	True	1	2.181244331999551
+19	l	105	7	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/255.mp3	Det var et foto som skulle forestille hendes datter	l	True	1	2.0521024099998613
+19	l	109	7	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/90.mp3	Det er klart at pressen vil foretrække en sejr	l	True	1	1.3550071669997124
+19	l	99	7	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/214.mp3	Det vil enten begejstre eller irritere brugerne	s	False	1	1.3302913089992217
+19	l	108	7	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/58.mp3	Vi kan stadig huske hvad vi optog i studiet	s	False	1	2.4894267399995442
+19	l	107	7	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/178.mp3	Deres arbejde sikrede dem et nyt mandat	l	True	0	4.119347645000744
+19	l	112	7	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/49.mp3	Katten vil jo bare gerne varme sig i solen	s	False	1	1.0583729079990007
+19	l	104	7	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/28.mp3	De diskuterede både revolutionen og dens betydning	s	False	1	1.2359983080004895
+19	l	111	7	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/70.mp3	Der er mange cyklister der godt kan håndtere tæt trafik	s	False	1	2.804873504999705
+19	l	100	7	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/181.mp3	Der er en landmand der uddeler gratis pærer	s	False	1	2.2406174400002783
+19	l	119	8	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/88.mp3	Vores stykke tiltalte faktisk en seriøs instruktør	s	False	1	3.842730221000238
+19	l	118	8	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/104.mp3	Det er en teknisk fejl som har afbrudt showet	l	True	1	1.6181405709994579
+19	l	121	8	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/207.mp3	De er grundige når de behandler et lovforslag	l	True	1	1.908430210000006
+19	l	114	8	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/204.mp3	Den her tegnestue har designet vores hotel	s	False	0	4.461270630999934
+19	l	127	8	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/174.mp3	Han har endelig fundet glæden i arbejdet	s	False	1	1.8175849340004788
+19	l	120	8	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/39.mp3	De var kendte før teateret hævede niveauet	s	False	1	0.8823200879996875
+19	l	122	8	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/92.mp3	Deres advokat overbeviste os på fem minutter	l	True	1	2.1570705980011553
+19	l	113	8	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/328.mp3	Det var hemmeligt at vi havde lavet en film	l	True	1	1.445913493000262
+19	l	126	8	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/76.mp3	Han opmuntrede os til at teste chokoladen	l	True	1	1.3641843120003614
+19	l	123	8	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/232.mp3	Han har både drevet et flyselskab og et hotel	s	False	1	2.5131778989998566
+19	l	115	8	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/158.mp3	Beboerne befinder sig egentlig godt i deres boliger	s	False	1	1.773062045000188
+19	l	125	8	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/53.mp3	Det er min ven som har den røde campingvogn	l	True	1	1.580616192000889
+19	l	128	8	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/359.mp3	Der er mange økonomer der skriver om pension	s	False	1	1.8008882390004146
+19	l	117	8	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/306.mp3	Vi kan skræddersy en løsning til jeres virksomhed	l	True	1	1.7820918380002695
+19	l	124	8	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/97.mp3	Jeg er ansvarlig imens firmaet undersøger kontrakten	l	True	0	3.173732432000179
+19	l	116	8	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/292.mp3	Der er en kat der skjuler sig bag blomsterne	l	True	0	2.660188208999898
+19	l	143	9	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/256.mp3	Han tiltrak bare mere arbejde og flere kunder	s	False	1	2.143062421999275
+19	l	130	9	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/150.mp3	Det var lidt sjovt at skyen lignede en bamse	l	True	1	3.575196892999884
+19	l	140	9	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/41.mp3	De har selv valgt hvem der skal tegne huset	s	False	1	3.1693177979996108
+19	l	131	9	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/127.mp3	Jeg har sagt hvad han skal øve sig på inden forestillingen	s	False	1	2.251497836999988
+19	l	136	9	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/305.mp3	Efter skolen begyndte han vistnok på gymnasiet	s	False	1	3.6526894189992163
+19	l	137	9	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/170.mp3	Brugerne kan henvende sig til vores afdeling	l	True	1	1.544393875001333
+19	l	129	9	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/136.mp3	Vi har beskrevet hvordan man kan følge med i sagen	l	True	1	1.703864720000638
+19	l	142	9	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/15.mp3	Det er naturligt at ægteskabet former vores tilværelse	l	True	1	1.805026308999004
+19	l	132	9	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/291.mp3	Man skal helst både rulle og folde dejen	s	False	1	1.6600975359997392
+19	l	144	9	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/96.mp3	Der er reklamer der opfordrer til mindre forbrug	s	False	1	1.257011493000391
+19	l	134	9	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/187.mp3	Hun syntes at vi skulle variere spørgsmålene	l	True	1	1.3121851870000683
+19	l	138	9	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/12.mp3	Det er dejligt hvis fonden gerne vil støtte byggeriet	s	False	0	2.499838510999325
+19	l	133	9	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/85.mp3	Det var en replik som instruktøren havde foreslået	l	True	1	2.5728241710003203
+19	l	135	9	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/130.mp3	Han udviste altid respekt for sine modstandere	s	False	1	2.4582418000009056
+19	l	141	9	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/242.mp3	Han ville fremstille sine påstande i radioen	l	True	1	1.5318822459994408
+19	l	139	9	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/333.mp3	Han reddede både sin søn og ven i sikkerhed	s	False	1	2.9017696470000374
+19	l	159	10	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/358.mp3	Hun kom både til en koncert og til en premiere	s	False	1	1.3112450930002524
+19	l	151	10	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/210.mp3	Det var svært for ham at parkere vognen	l	True	0	0.2365106220004236
+19	l	146	10	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/241.mp3	Det var en politiker som havde formuleret kravet	s	False	0	3.2949930040012987
+19	l	157	10	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/186.mp3	Selskabet har faktisk publiceret otte bøger	l	True	1	2.480258141000377
+19	l	152	10	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/343.mp3	De beskrev hvad de havde repareret ved knallerten	s	False	1	2.345087173000138
+19	l	158	10	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/310.mp3	I den her sal plejer vi at danse uden sko	l	True	1	1.8710587010009476
+19	l	149	10	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/18.mp3	Det beviste at man kan dele alle lige tal med to	l	True	1	3.1760456770007295
+19	l	148	10	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/233.mp3	Der var mange passagerer der ventede i lufthavnen	s	False	1	0.28165899099985836
+19	l	155	10	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/55.mp3	Der er en elev der tit smiler til vores rektor	s	False	1	3.273584395999933
+19	l	153	10	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/195.mp3	De har afvist at de vil uddele flere biler lige nu	s	False	0	1.633905295000659
+19	l	145	10	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/269.mp3	Det er imponerende at de har vundet guld	l	True	1	1.8098130879989185
+19	l	156	10	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/243.mp3	Vi er kendte fordi vi har forandret branchen	s	False	1	1.3411885090008582
+19	l	147	10	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/302.mp3	Jeg var venlig selvom de gentog deres kritik	s	False	1	2.0900007260006532
+19	l	160	10	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/347.mp3	De gentog at man ikke må pille ved bilerne	s	False	1	3.5487885189995723
+19	l	150	10	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/229.mp3	Vores kaptajn præsenterede mig for ambassadøren	l	True	1	2.289918812999531
+19	l	154	10	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/87.mp3	De er ivrige fordi en motorvej kan forbinde områderne	l	True	1	2.6487693449998915
+19	l	161	11	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/124.mp3	Der var en overlæge der smilede til min tante	s	False	0	2.198780867000096
+19	l	174	11	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/182.mp3	Han var for hurtig da han planlagde turneringen	l	True	1	1.3705370299994684
+19	l	171	11	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/234.mp3	Han var tit glad når han uddelte breve	s	False	1	1.1588257050007087
+19	l	175	11	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/349.mp3	Protesterne spredte sig hurtigt til hele byen	s	False	1	1.4124255770002492
+19	l	168	11	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/208.mp3	En eller anden journalist ventede på mig i gangen	s	False	1	2.540657960000317
+19	l	162	11	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/56.mp3	Hun blev ansat fordi hun imponerede landstræneren	l	True	1	3.374457687001268
+19	l	170	11	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/122.mp3	Det er en ide som kan fremme beskæftigelsen	l	True	1	1.4446508849996462
+19	l	167	11	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/61.mp3	Min mand råbte et eller andet til maleren	s	False	1	1.3257363329994405
+19	l	176	11	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/304.mp3	Det er meget vigtigt at de deler den information	s	False	1	4.052391121000255
+19	l	172	11	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/128.mp3	Det er unikt at en bog kan udløse så meget glæde	s	False	1	3.475299857000209
+19	l	166	11	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/221.mp3	Jeg har lige købt en gave til min kammerat	l	True	1	1.9317302250001376
+19	l	165	11	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/236.mp3	Hun forstår hvorfor man skal inddrage børnene	l	True	1	2.1975751040008618
+19	l	164	11	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/177.mp3	I oktober skal vi nok standse byggeriet	s	False	1	1.9173157550012547
+19	l	173	11	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/69.mp3	Alle flaskerne skal selvfølgelig indeholde øl	l	True	1	1.4042974210005923
+19	l	169	11	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/11.mp3	Der var et marked der lå på det grønne område	l	True	1	2.0462561620006454
+19	l	163	11	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/17.mp3	En rådgiver havde netop oprettet den for et ægtepar	s	False	1	1.5305435760001274
+19	l	185	12	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/30.mp3	Vi var trygge fordi min søster havde anbefalet stedet	l	True	1	2.1086399800005893
+19	l	192	12	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/131.mp3	De omtalte heldigvis at vi har øget produktionen	s	False	1	1.7390279179999197
+19	l	191	12	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/148.mp3	Jeg uddannede mig til tømrer efter folkeskolen	s	False	1	1.240159994998976
+19	l	178	12	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/167.mp3	Han erkendte at han måtte udsætte arrangementet	s	False	0	3.782465432999743
+19	l	177	12	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/321.mp3	Vi risikerer at de vil gennemgå vores regnskab	s	False	0	3.192150053999285
+19	l	187	12	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/190.mp3	Hun er stolt fordi vi reklamerer for hendes butik	s	False	1	1.7880411710011685
+19	l	181	12	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/227.mp3	Det var praktisk at operationen foregik om sommeren	l	True	1	2.5070577159985987
+19	l	190	12	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/156.mp3	Der var flere lande der søgte en alliance	l	True	1	1.7549249339990638
+19	l	184	12	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/114.mp3	Der er kommuner der stadig tillader afstemninger	s	False	1	2.9388335929997993
+19	l	186	12	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/45.mp3	Det var vores bus som havde passeret grænsen	l	True	1	1.7726332090005599
+19	l	188	12	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/200.mp3	Jeg var træt da jeg nåede til den femte kilometer	s	False	1	1.587769202000345
+19	l	183	12	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/78.mp3	Han var lettet fordi de havde underskrevet kontrakten	l	True	0	3.1789087300003303
+19	l	189	12	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/42.mp3	Det var smart at pigerne arrangerede min fødselsdag	l	True	1	1.6483774819989776
+19	l	180	12	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/354.mp3	I anden halvleg skal vi satse mere på angreb	l	True	0	2.603837227999975
+19	l	179	12	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/346.mp3	Vi skal fordele alt materialet blandt deltagerne	l	True	0	4.051176532000682
+19	l	182	12	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/285.mp3	Vi vil nævne hvorfor vi udleverer dokumenterne	l	True	1	2.655293490000986
+19	l	199	13	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/360.mp3	Hun var populær fordi hun ville hæve niveauet	l	True	0	2.1661287199985964
+19	l	203	13	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/36.mp3	Det bliver pasta som skal erstatte den sædvanlige ret	s	False	1	1.2264489799999865
+19	l	197	13	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/199.mp3	Der var en gruppe der straks forlod biografen	l	True	1	1.958412355999826
+19	l	200	13	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/212.mp3	Han havde overladt alle sine forretninger til datteren	s	False	1	1.574845749000815
+19	l	208	13	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/219.mp3	Det er muligt at reglerne virker ret enkle	s	False	1	1.926198958999521
+19	l	207	13	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/138.mp3	Efter ferien kan vi rette vores fokus mod fremtiden	s	False	1	2.111031730000832
+19	l	198	13	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/169.mp3	Hver eneste dag løfter de en hel masse kasser	l	True	1	2.670105027000318
+19	l	196	13	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/253.mp3	Maleriet kostede os kun et mindre beløb	s	False	1	1.9327971169986995
+19	l	205	13	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/211.mp3	På tirsdag kan vi svare på din henvendelse	l	True	1	1.812676437000846
+19	l	201	13	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/297.mp3	Jeg havde oplyst kunden om det præcise beløb	l	True	1	1.5350837980004144
+19	l	194	13	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/270.mp3	I den her sæson må vi nok opgive håndbold	l	True	1	2.1506691000013234
+19	l	204	13	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/274.mp3	Hun er venlig selvom jeg parkerede på hendes plads	s	False	1	1.8341551909998088
+19	l	202	13	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/147.mp3	Han havde accepteret at de forandrede spillet	l	True	1	1.7282519709988264
+19	l	193	13	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/32.mp3	Det er glædeligt at flertallet kan påvirke samfundet	l	True	1	2.059150574999876
+19	l	206	13	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/151.mp3	Hver aften gentager han de samme replikker	l	True	1	1.5225907739986724
+19	l	195	13	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/275.mp3	De har afsløret hvem der byggede møblerne	s	False	1	2.56411293400015
+19	l	224	14	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/276.mp3	Det var klogt at han brugte sine muligheder	s	False	1	1.6745039170000382
+19	l	212	14	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/10.mp3	Han undrede sig over deres kreativitet og deres mod	s	False	1	1.5566741010006808
+19	l	211	14	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/289.mp3	Vi beklager at vi ringede på midt i udsendelsen	s	False	1	2.560006165998857
+19	l	214	14	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/268.mp3	Han viste os hvordan man skal binde et slips	l	True	1	2.067274084998644
+19	l	218	14	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/307.mp3	De havde valgt at inddrage alt personalet	l	True	1	2.259816709000006
+19	l	215	14	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/67.mp3	De havde udsendt brevet til alle embedsmændene	s	False	1	1.2735950719998073
+19	l	217	14	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/352.mp3	Han vidste at de skulle grave længe efter skatten	l	True	1	2.2200334779990953
+19	l	210	14	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/327.mp3	Han har indset hvor afgørende det er at forhandle	l	True	1	1.7153687589998299
+19	l	223	14	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/23.mp3	Chefen opdagede hvem der havde repareret lampen	s	False	1	1.7677917540004273
+19	l	221	14	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/216.mp3	Vi var trygge selvom vi havde sparet på sikkerheden	l	True	1	2.2814478450000024
+19	l	209	14	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/263.mp3	Han hævdede rent faktisk at han ejede tre villaer	s	False	0	2.450069820000863
+19	l	216	14	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/222.mp3	Hun håbede at hun kunne udstille sine skulpturer	s	False	1	3.007319528000153
+19	l	213	14	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/332.mp3	Det er dit orkester som skal underholde pensionisterne	l	True	1	4.451314489999277
+19	l	219	14	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/144.mp3	De bliver glade når deres favorit scorer	s	False	1	1.4680905200002599
+19	l	222	14	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/65.mp3	Dagbladene beskæftiger sig med situationen i udlandet	l	True	1	3.0159074700004567
+19	l	220	14	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/338.mp3	De tror vist at vi vil hilse på statsministeren	s	False	1	3.681814662000761
+19	l	230	15	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/185.mp3	I morgen vil de åbenbart forstærke gulvet	l	True	1	1.4501157289996627
+19	l	234	15	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/134.mp3	Hun var meget kreativ da hun indrettede sit sommerhus	l	True	1	1.8976609050005209
+19	l	233	15	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/247.mp3	Jeg ville ønske at vi kunne udskyde jubilæet	l	True	1	2.0594324659996346
+19	l	236	15	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/258.mp3	Mit barnebarn løb frem og tilbage på det glatte gulv	s	False	1	3.3055544950002513
+19	l	225	15	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/283.mp3	Han var vågen da hans partner bankede på ruden	l	True	1	2.2822694170008617
+19	l	232	15	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/299.mp3	Det er kun retten som kan dømme i sagen	s	False	1	1.2791396909997275
+19	l	239	15	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/193.mp3	Det er godt at de vil lytte til vores forslag	s	False	1	3.3770935450011166
+19	l	226	15	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/59.mp3	Det er interessant at turisterne må ryge i bussen	s	False	0	2.083897837999757
+19	l	231	15	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/290.mp3	Det var en af sangerne som gik i pausen	s	False	1	1.6110305629990762
+19	l	240	15	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/230.mp3	Hun har tilladt at vi ryger på vores kontor	l	True	0	1.5007931620002637
+19	l	238	15	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/99.mp3	Vi fornemmede hvem der kunne bruge mere papir	l	True	1	2.0160474330004945
+19	l	235	15	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/26.mp3	Du registrerede vel at vi brugte alle dine materialer	l	True	0	3.205244868999216
+19	l	228	15	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/239.mp3	Forhandleren fristede os med italiensk kaffe	s	False	1	1.8324878149996948
+19	l	229	15	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/280.mp3	Det er vores blad som skal udpege vinderen	l	True	1	1.5097277909990225
+19	l	227	15	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/225.mp3	Der er bare nogle hensyn der vejer tungere	s	False	1	2.636445718999312
+19	l	237	15	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/196.mp3	Det var hans synspunkter som tiltalte min veninde	l	True	1	2.8158719799994287
+19	l	256	16	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/309.mp3	Han forsøger at skabe et netværk og en portefølje	s	False	1	2.1573275289993035
+19	l	247	16	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/341.mp3	Der er få kommuner der vil øge kontrollen	s	False	1	1.5302756910004973
+19	l	253	16	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/183.mp3	Min ven arbejder stadigvæk på et landbrug	l	True	1	1.8760968990009133
+19	l	255	16	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/284.mp3	De havde allerede hængt stjerner i vinduerne	s	False	1	2.1404388760001893
+19	l	246	16	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/348.mp3	Det er en strategi som kan begrænse truslen	s	False	0	1.9813510320000205
+19	l	249	16	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/129.mp3	På onsdag skal jeg ud og handle med en veninde	l	True	1	2.941910399000335
+19	l	242	16	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/340.mp3	Hun træner især sin mave og sine arme	l	True	1	2.38972344099966
+19	l	248	16	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/84.mp3	Vi konkluderede at vi burde begynde madlavningen	s	False	1	1.7230730100000073
+19	l	243	16	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/19.mp3	Det var vores lærer som var nået frem før halvlegen	s	False	1	1.7667278290009563
+19	l	254	16	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/47.mp3	Der var nogle lærere der ville oprette en forening	l	True	1	2.0102204650011117
+19	l	250	16	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/180.mp3	Han havde fortjent både gevinsten og gaverne	l	True	1	2.6942491840000002
+19	l	252	16	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/264.mp3	Jeg har allerede vænnet mig til den lange træning	s	False	1	1.7071596049991058
+19	l	244	16	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/223.mp3	Det var oppositionen som dominerede debatten	l	True	0	2.05374620099974
+19	l	241	16	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/325.mp3	Hun var meget opmærksom når hun kogte pasta	s	False	0	2.1599428030003764
+19	l	251	16	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/123.mp3	Vi burde kende både sproget og kulturen	s	False	1	2.258096450999801
+19	l	245	16	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/22.mp3	I bliver rige hvis efterspørgslen pludselig stiger	l	True	1	3.606176260000211
+19	l	265	17	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/34.mp3	Hendes chauffør rakte hende en værdifuld ring	l	True	1	2.228673183000865
+19	l	267	17	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/184.mp3	Det var klart at stolene tilhørte arbejdspladsen	l	True	0	4.307065881999733
+19	l	268	17	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/254.mp3	Hun har foreslået at vi også inviterer borgerne	s	False	1	2.612385197000549
+19	l	264	17	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/238.mp3	I går fungerede radioen kun om aftenen	s	False	1	2.3791924830002245
+19	l	266	17	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/261.mp3	I den her park kan man hvile sig i skyggen	l	True	1	1.2471851909995166
+19	l	263	17	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/237.mp3	Det er helt tydeligt at vi kun fejrer vinderne	s	False	1	2.7715459690007265
+19	l	259	17	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/73.mp3	Jeg bestemte hvad vi skulle lege sidste lørdag	s	False	1	1.346884944001431
+19	l	272	17	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/279.mp3	De fremhæver at de forstår vores værdier	s	False	1	1.4572211100003187
+19	l	270	17	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/287.mp3	I april skal jeg igen synge sammen med mit kor	s	False	0	3.787756488998639
+19	l	260	17	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/141.mp3	Det er kun pressen som bruger meningsmålingen	l	True	0	3.731557143999453
+19	l	271	17	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/115.mp3	Hun var meget alvorlig mens retssagen foregik	s	False	1	1.926206722000643
+19	l	262	17	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/83.mp3	Hun har ofte hældt en lille smule olie i sit hår	s	False	0	2.197224104998895
+19	l	258	17	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/266.mp3	De var meget ivrige fordi vi stemte på deres idé	s	False	0	1.0678869769999437
+19	l	257	17	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/79.mp3	Min kollega glemte sin taske på biblioteket	s	False	0	2.5623878789992887
+19	l	269	17	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/319.mp3	I vores kvarter låser vi nærmest aldrig dørene	l	True	1	1.894596255999204
+19	l	261	17	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/21.mp3	Der er banker der udbetaler renter hvert kvartal	l	True	1	4.358160759000384
+19	l	273	18	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/323.mp3	Han har tjent og videregivet en hel masse penge	l	True	1	3.18005534599979
+19	l	279	18	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/160.mp3	Det er fint at borgmesteren kan inspirere landsholdet	s	False	1	4.808953228999599
+19	l	277	18	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/108.mp3	Det er godt at næstformanden overtog kontrollen	l	True	1	1.2397833060003904
+19	l	280	18	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/320.mp3	Den her vej leder jer direkte ind til centrum	s	False	1	1.98371732600026
+19	l	288	18	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/37.mp3	Dyrlægen kiggede netop på dens stærke ben	s	False	1	4.4258486540002195
+19	l	286	18	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/314.mp3	Der var en rådgiver der analyserede valget	l	True	1	1.723172533998877
+19	l	278	18	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/330.mp3	Hun takkede igen sin bror for mobiltelefonen	l	True	1	2.9036676100004115
+19	l	282	18	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/68.mp3	Han argumenterede for at vi skulle udgive en tegneserie	l	True	1	2.8945082999998704
+19	l	283	18	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/344.mp3	Det var sjovt at hesten vendte sig mod en dame	l	True	0	2.227750994999951
+19	l	285	18	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/27.mp3	Det er vejret som næsten har ødelagt vores forsøg	l	True	1	1.8694149999992078
+19	l	275	18	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/259.mp3	Vi har opsporet hvem der først oversatte digtet	s	False	1	1.0903346159993816
+19	l	287	18	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/100.mp3	Det var forståeligt at anbefalingen imponerede køberen	s	False	1	2.5316417180001736
+19	l	276	18	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/94.mp3	Det var en sønderjysk dreng som scorede målet	s	False	1	1.5270531219994155
+19	l	274	18	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/339.mp3	Det var politikerne som dominerede debatten	l	True	1	1.5167511340005149
+19	l	281	18	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/329.mp3	I næste sæson kan de kvalificere sig til superligaen	l	True	1	3.268091055999321
+19	l	284	18	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/103.mp3	Vi må antage at de vil udarbejde en rapport	s	False	1	1.736862633999408
+19	l	292	19	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/35.mp3	Jeg vil tilføje at han har offentliggjort den her rapport	s	False	1	2.095398990999456
+19	l	300	19	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/75.mp3	På fredag skal vi køre ned til et billigt hotel	s	False	1	2.3371991999993043
+19	l	304	19	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/313.mp3	Det er et lys som kan lyse i tre døgn	s	False	1	1.717395702999056
+19	l	298	19	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/249.mp3	Hun vil uddanne sig til betjent eller psykolog	l	True	1	2.986064193999482
+19	l	296	19	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/301.mp3	Der var et skib der lå i en jysk havn	s	False	1	4.3365028990010615
+19	l	297	19	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/202.mp3	Hun fastsætter hvordan vi skal binde buketterne	l	True	1	1.5695224749997578
+19	l	303	19	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/63.mp3	De sammenlignede materialet med beton og stål	s	False	1	2.5336554819987214
+19	l	302	19	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/189.mp3	Der er ret mange dansere der går til badminton	l	True	1	4.130644242000926
+19	l	294	19	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/218.mp3	De vil offentliggøre hvornår de tæller stemmerne	s	False	0	2.110031965001326
+19	l	291	19	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/173.mp3	Hun er klog fordi hun selv kunne løse problemet	s	False	1	0.458188593000159
+19	l	301	19	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/140.mp3	Vi fastslog at vi gerne vil hjælpe passagererne	l	True	1	1.922741940999913
+19	l	293	19	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/163.mp3	Det var en avis som ville begrænse sit forbrug	l	True	1	1.7689312319998862
+19	l	289	19	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/300.mp3	Vores magasin vil gerne udgive flere digte	s	False	0	2.6746564349996333
+19	l	295	19	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/77.mp3	Det er en sejr som virkelig kan forene vores land	s	False	1	2.294837837000159
+19	l	290	19	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/209.mp3	Han testede hvor meget kæden kunne klare	l	True	1	1.8406729029993585
+19	l	299	19	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/86.mp3	Der var medier der helst ville hylde regeringen	s	False	1	1.8927718579998327
+19	l	311	20	7	2	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/125.mp3	Vi er optimistiske selvom vores anfører er stoppet	s	False	1	3.07812741700036
+19	l	313	20	9	3	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/50.mp3	Han skal varsle hvornår han maler vores tag	l	True	1	2.1433920390009007
+19	l	320	20	16	4	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/335.mp3	Han bliver ivrig når I roser hans værk	l	True	0	1.1149871020006685
+19	l	315	20	11	3	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/109.mp3	Hver måned afsætter de tyve kilo gulerødder	l	True	0	1.8444772109996848
+19	l	305	20	1	1	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/116.mp3	Dagbladet havde dokumenteret hele begivenheden	s	False	0	1.3711560600004304
+19	l	308	20	4	1	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/257.mp3	Der er ret mange amerikanere der køber en gård	s	False	1	1.138918698999987
+19	l	314	20	10	3	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/324.mp3	Der er mange musikere der nyder godt af festivalerne	l	True	1	2.558050618001289
+19	l	317	20	13	4	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/311.mp3	De ville flytte al maden ned til stranden	l	True	1	3.3771974350001983
+19	l	319	20	15	4	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/14.mp3	De gættede på hvem der først ville springe ned fra scenen	s	False	1	1.6759769660002348
+19	l	316	20	12	3	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/172.mp3	Det kan ende med en førsteplads eller en tredjeplads	s	False	1	2.2707933539986698
+19	l	318	20	14	4	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/215.mp3	Der var et barn der gerne ville hive i mit hår	l	True	1	1.9275233349999326
+19	l	312	20	8	2	hvisket	False	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/350.mp3	Der var et krydderi der forbedrede smagen	s	False	1	1.768419318999804
+19	l	306	20	2	1	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/91.mp3	På den egn koger man typisk ænderne i vin	s	False	0	1.4292370519997348
+19	l	310	20	6	2	hvisket	True	/Users/kristinaeggers/Documents/EM2/Run/audio/hvisket/228.mp3	I januar drømmer vi ofte om solskin og ferie	l	True	1	2.901274707999619
+19	l	307	20	3	1	tale	False	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/179.mp3	Jeg håber at de renser cyklerne inden etapen	s	False	1	0.8946174899992911
+19	l	309	20	5	2	tale	True	/Users/kristinaeggers/Documents/EM2/Run/audio/tale/281.mp3	Hun genkendte både musikken og teksten	l	True	1	1.6635463890015671

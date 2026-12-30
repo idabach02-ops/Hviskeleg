@@ -1,0 +1,321 @@
+deltager	ja_tast	trial	block	condition	volume	stemme	congruent	sample	probe	tast	svar	korrekt	rt
+32	s	6	1	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/24.mp3	Det var rigtigt at familierne gerne måtte leje en bolig	l	False	0	3.154530400002841
+32	s	13	1	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/333.mp3	Han reddede både sin kone og ven i sikkerhed	s	True	1	0.9096167999960016
+32	s	3	1	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/288.mp3	Vi overlod selvfølgelig alle opgaverne til fagfolk	s	True	0	1.5397837000200525
+32	s	1	1	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/136.mp3	Vi har beskrevet hvordan man kan følge med i sagen	l	False	0	1.9319647999946028
+32	s	9	1	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/172.mp3	Det kan ende med en førsteplads eller en andenplads	s	True	1	1.958121100004064
+32	s	11	1	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/97.mp3	Jeg er ansvarlig imens firmaet undersøger kontrakten	s	True	0	1.8965598000213504
+32	s	5	1	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/342.mp3	Hun var usædvanlig fordi hun godt kunne lide regnvejr	s	True	1	2.97376809999696
+32	s	12	1	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/245.mp3	De vil undersøge hvordan man kan ændre reglerne	l	False	1	1.7267270000011194
+32	s	2	1	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/276.mp3	Det var klogt at han udnyttede sine muligheder	l	False	0	1.1195385000028182
+32	s	7	1	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/310.mp3	I den her sal plejer vi at træne uden sko	s	True	0	2.445421299984446
+32	s	14	1	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/70.mp3	Der er mange bilister der godt kan håndtere tæt trafik	s	True	1	1.7696199000056367
+32	s	16	1	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/356.mp3	Hun ønskede egentlig at de ville renovere teateret	l	False	1	1.7045201000000816
+32	s	8	1	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/229.mp3	Vores kaptajn præsenterede mig for ministeren	l	False	1	1.9261674000008497
+32	s	4	1	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/268.mp3	Han viste os hvordan man skal binde et tørklæde	s	True	0	2.2677835000213236
+32	s	10	1	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/222.mp3	Hun håbede at hun kunne udstille sine malerier	s	True	1	1.7530708000122104
+32	s	15	1	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/117.mp3	De så hvordan han flyttede sig med bolden	l	False	1	1.8264240999997128
+32	s	32	2	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/284.mp3	De havde allerede hængt stjerner i vinduerne	l	False	1	1.2375381999881938
+32	s	29	2	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/226.mp3	Deres samtaler drejede sig typisk kun om sport	s	True	1	1.4119889000139665
+32	s	30	2	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/322.mp3	Det var det lave tryk som skabte stormen	s	True	1	1.1831849000009242
+32	s	23	2	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/227.mp3	Det var praktisk at operationen foregik om vinteren	l	False	1	2.026800899999216
+32	s	20	2	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/305.mp3	Efter skolen begyndte han vistnok på gymnasiet	s	True	0	1.3187996000051498
+32	s	31	2	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/314.mp3	Der var en rådgiver der kommenterede valget	l	False	1	1.5887669999792706
+32	s	21	2	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/87.mp3	De er ivrige fordi en motorvej kan forbinde områderne	s	True	1	2.5872399999934714
+32	s	19	2	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/247.mp3	Jeg ville ønske at vi kunne udskyde mødet	l	False	1	1.0285895999986678
+32	s	26	2	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/252.mp3	Næste år vil jeg gerne fortsætte som ordfører	s	True	1	1.5681825000210665
+32	s	18	2	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/290.mp3	Det var en af sangerne som forsvandt i pausen	s	True	1	1.582463499973528
+32	s	17	2	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/20.mp3	Lastbilerne larmede og støjede tæt ved vores hus	s	True	1	3.586714800010668
+32	s	22	2	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/55.mp3	Der er en elev der tit vinker til vores rektor	l	False	0	3.5939302000042517
+32	s	28	2	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/190.mp3	Hun er stolt fordi vi reklamerer for hendes butik	l	False	1	1.8900048999930732
+32	s	25	2	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/18.mp3	Det beviste at man kan dele alle lige tal med to	s	True	1	3.4369199999782722
+32	s	24	2	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/166.mp3	I burde nok drøfte ordningen med en advokat	l	False	1	2.0604873999836855
+32	s	27	2	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/45.mp3	Det var vores tog som havde passeret grænsen	l	False	1	1.5227005000051577
+32	s	43	3	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/289.mp3	Vi beklager at vi ringede på midt i udsendelsen	s	True	0	1.7152398000180256
+32	s	37	3	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/291.mp3	Man skal helst både rulle og sprede dejen	s	True	1	4.350788699986879
+32	s	44	3	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/327.mp3	Han har indset hvor vigtigt det er at forhandle	l	False	1	1.9758599000051618
+32	s	33	3	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/62.mp3	Det var en titel som afspejlede hendes succes	l	False	0	1.6564130999904592
+32	s	47	3	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/292.mp3	Der er en kat der skjuler sig bag blomsterne	l	False	1	1.2420139000169002
+32	s	36	3	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/127.mp3	Jeg har sagt hvad han skal øve sig på inden forestillingen	s	True	0	0.10715049999998882
+32	s	48	3	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/83.mp3	Hun har ofte hældt en lille smule vand i sit hår	l	False	1	1.2496823999972548
+32	s	46	3	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/353.mp3	Det er romantisk at han giftede sig med sin sygeplejerske	s	True	1	1.3424394000030588
+32	s	41	3	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/49.mp3	Koen vil jo bare gerne varme sig i solen	s	True	1	1.1772372999985237
+32	s	42	3	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/143.mp3	Der var en komponist der virkelig begejstrede kritikerne	s	True	1	1.8796424000174738
+32	s	34	3	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/46.mp3	Jeg foretrækker altid fred og ro på min ferie	s	True	1	1.063075200014282
+32	s	38	3	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/183.mp3	Min ven arbejder stadigvæk på et landbrug	s	True	1	1.6566896000003908
+32	s	40	3	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/131.mp3	De omtalte heldigvis at vi har øget produktionen	l	False	1	0.10995039998670109
+32	s	35	3	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/110.mp3	Herrerne havde fulgt os helt hen til landsbyen	s	True	0	0.5689654999878258
+32	s	45	3	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/267.mp3	Langt de fleste forandringer sker i storbyerne	s	True	1	1.3586606000026222
+32	s	39	3	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/225.mp3	Der er bare nogle hensyn der vejer tungere	l	False	1	0.17246619999059476
+32	s	57	4	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/208.mp3	En eller anden journalist ventede på mig i køkkenet	s	True	1	1.461101900000358
+32	s	54	4	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/35.mp3	Jeg vil tilføje at han har offentliggjort den her artikel	s	True	1	1.2420469999779016
+32	s	62	4	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/47.mp3	Der var nogle lærere der ville oprette en forening	s	True	1	1.3027846000040881
+32	s	50	4	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/240.mp3	Hun synes at jeg skal blande mig i forhandlingerne	l	False	0	0.7794529999955557
+32	s	49	4	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/111.mp3	Han håber at vi efterlader vores halvdel på øen	l	False	0	0.2372497000033036
+32	s	61	4	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/200.mp3	Jeg var færdig da jeg nåede til den femte kilometer	s	True	1	1.0727740000002086
+32	s	64	4	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/274.mp3	Hun er venlig selvom jeg parkerede på hendes plads	l	False	1	0.9921948999981396
+32	s	60	4	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/324.mp3	Der er mange sangere der nyder godt af festivalerne	l	False	1	1.387210100016091
+32	s	59	4	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/108.mp3	Det er godt at bestyrelsen overtog kontrollen	l	False	1	1.0013193000049796
+32	s	58	4	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/146.mp3	Det er rigtigt at kongressen vil påtage sig projektet	s	True	1	1.061959399987245
+32	s	51	4	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/209.mp3	Han testede hvor meget snoren kunne klare	s	True	0	0.9213631000020541
+32	s	52	4	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/56.mp3	Hun blev udtaget fordi hun imponerede landstræneren	l	False	1	0.23598100000526756
+32	s	55	4	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/253.mp3	Maleriet kostede os kun et mindre beløb	l	False	1	0.9391396999999415
+32	s	56	4	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/357.mp3	Det var bestyrelsen som havde godkendt projektet	l	False	1	1.2495709000213537
+32	s	63	4	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/335.mp3	Han bliver ivrig når I roser hans værk	l	False	1	1.2298122000065632
+32	s	53	4	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/282.mp3	Der var en læge der reagerede på indlægget	s	True	1	1.1103460000013001
+32	s	70	5	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/145.mp3	Hun har besluttet hvordan vi skal sænke niveauet	s	True	1	0.9250102999794763
+32	s	80	5	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/128.mp3	Det er unikt at en bog kan udløse så meget glæde	l	False	1	1.0269443000142928
+32	s	77	5	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/92.mp3	Deres advokat overbeviste os på fem minutter	s	True	1	1.2290371999843046
+32	s	73	5	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/285.mp3	Vi vil nævne hvorfor vi udleverer dokumenterne	s	True	1	1.1789419999986421
+32	s	74	5	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/139.mp3	Det vil medføre en gevinst for hele samfundet	s	True	1	1.2703807999787387
+32	s	72	5	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/350.mp3	Der var et krydderi der forbedrede smagen	l	False	1	0.21925749999354593
+32	s	69	5	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/201.mp3	Han havde tegnet ansigter på alle maskinerne	s	True	1	1.0978811999957543
+32	s	76	5	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/237.mp3	Det er helt tydeligt at vi kun fejrer vinderne	l	False	1	1.1570443000236992
+32	s	68	5	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/91.mp3	På den egn koger man typisk kyllingerne i vin	l	False	1	0.24087410001084208
+32	s	71	5	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/95.mp3	Han takkede både for koncerten og for omgangen	s	True	0	1.6702815000026021
+32	s	66	5	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/241.mp3	Det var en politiker som havde formuleret kravet	l	False	0	0.2910130999807734
+32	s	79	5	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/243.mp3	Vi er kendte fordi vi har forandret branchen	l	False	1	1.4041228000132833
+32	s	75	5	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/275.mp3	De har afsløret hvem der byggede møblerne	l	False	1	1.3227781000023242
+32	s	78	5	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/50.mp3	Han skal varsle hvornår han maler vores tag	s	True	1	1.267108299973188
+32	s	65	5	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/151.mp3	Hver aften gentager han de samme replikker	l	False	0	2.3358905999921262
+32	s	67	5	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/39.mp3	De var kendte før teateret hævede niveauet	s	True	0	0.7339455000183079
+32	s	88	6	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/130.mp3	Han udviste altid respekt for sine modstandere	l	False	1	0.8958106000209227
+32	s	96	6	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/302.mp3	Jeg var venlig selvom de gentog deres kritik	l	False	1	1.153169000026537
+32	s	84	6	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/156.mp3	Der var flere lande der søgte en aftale	s	True	0	0.20982449999428354
+32	s	82	6	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/73.mp3	Jeg bestemte hvad vi skulle lege sidste søndag	l	False	0	0.22522870000102557
+32	s	92	6	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/174.mp3	Han har endelig fundet glæden i arbejdet	s	True	0	0.8632403000083286
+32	s	91	6	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/234.mp3	Han var tit glad når han uddelte breve	l	False	1	2.24970710001071
+32	s	90	6	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/270.mp3	I den her sæson må vi nok opgive håndbold	s	True	1	1.5544376999896485
+32	s	85	6	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/348.mp3	Det er en strategi som kan begrænse truslen	s	True	1	1.5014427999849431
+32	s	94	6	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/167.mp3	Han erkendte at han måtte udsætte arrangementet	s	True	1	1.3245432999974582
+32	s	83	6	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/349.mp3	Protesterne spredte sig hurtigt til hele byen	l	False	1	1.3002587000082713
+32	s	81	6	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/181.mp3	Der er en landmand der uddeler gratis æbler	s	True	1	1.3573626999859698
+32	s	86	6	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/85.mp3	Det var en replik som instruktøren havde foreslået	l	False	0	1.2759245999914128
+32	s	95	6	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/332.mp3	Det er dit kor som skal underholde pensionisterne	l	False	1	1.3836474000127055
+32	s	93	6	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/66.mp3	Det afhang af hvor de kunne anbringe stolene	s	True	1	1.3360666000226047
+32	s	87	6	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/188.mp3	Hun dukkede pludselig op med et glas og en sodavand	s	True	0	1.9167956999735907
+32	s	89	6	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/228.mp3	I januar drømmer vi ofte om solskin og ferie	s	True	1	1.2891519999830052
+32	s	108	7	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/74.mp3	Det var meget væsentligt at bandet kunne spille i takt	l	False	1	1.8683569999993779
+32	s	99	7	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/168.mp3	Det var mærkeligt at alle stjernerne lød så almindelige	s	True	0	1.4816838999977335
+32	s	107	7	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/210.mp3	Det var svært for ham at parkere vognen	l	False	1	1.5825635999790393
+32	s	103	7	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/343.mp3	De beskrev hvad de havde repareret ved knallerten	l	False	1	2.8867838000005577
+32	s	100	7	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/196.mp3	Det var hans holdninger som tiltalte min veninde	l	False	1	1.5213679999869782
+32	s	104	7	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/116.mp3	Dagbladet havde dokumenteret hele hændelsen	s	True	0	1.1335788999858778
+32	s	106	7	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/221.mp3	Jeg har lige købt en gave til min kammerat	s	True	1	2.0748574000026565
+32	s	101	7	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/22.mp3	I bliver rige hvis efterspørgslen pludselig stiger	s	True	1	1.9509665999794379
+32	s	102	7	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/98.mp3	Kunstneren havde virkelig boet midt på en strand	s	True	1	2.5630306000239216
+32	s	98	7	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/64.mp3	Han er kendt selvom han kun tager sære roller	l	False	0	0.7888227000075858
+32	s	105	7	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/256.mp3	Han tiltrak bare mere arbejde og flere opgaver	s	True	1	4.265722899988759
+32	s	112	7	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/36.mp3	Det bliver pasta som skal erstatte den sædvanlige ret	l	False	1	1.2370255000132602
+32	s	111	7	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/319.mp3	I vores kvarter lukker vi nærmest aldrig dørene	l	False	1	1.5430040000064764
+32	s	109	7	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/261.mp3	I den her park kan man hvile sig i skyggen	s	True	1	1.8385943000030238
+32	s	110	7	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/132.mp3	Det var en amerikaner som havde glemt frugterne	s	True	1	1.5921845000120811
+32	s	97	7	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/269.mp3	Det er imponerende at de har vundet guld	l	False	0	2.064681899995776
+32	s	118	8	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/301.mp3	Der var et skib der landede i en jysk havn	s	True	1	1.185887300001923
+32	s	127	8	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/316.mp3	Hun har kontaktet vedkommende i hemmelighed	l	False	1	1.8514430999930482
+32	s	113	8	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/249.mp3	Hun vil uddanne sig til betjent eller psykolog	s	True	1	2.2616215999878477
+32	s	124	8	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/346.mp3	Vi skal fordele alt materialet blandt deltagerne	l	False	1	1.3226566999801435
+32	s	116	8	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/184.mp3	Det var klart at stolene tilhørte arbejdspladsen	s	True	0	0.587505700008478
+32	s	125	8	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/158.mp3	Beboerne befinder sig egentlig godt i deres lejligheder	s	True	1	1.2437395000015385
+32	s	115	8	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/160.mp3	Det er fint at borgmesteren kan inspirere landsholdet	l	False	1	2.9492556999903172
+32	s	123	8	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/345.mp3	I februar skal jeg spille med mit band	s	True	0	1.4441007999994326
+32	s	126	8	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/264.mp3	Jeg har allerede vænnet mig til den hårde træning	s	True	1	1.2670399000053294
+32	s	121	8	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/163.mp3	Det var en avis som ville begrænse sit forbrug	s	True	1	2.557161700009601
+32	s	119	8	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/233.mp3	Der var mange passagerer der ventede i lufthavnen	l	False	1	1.7185412000108045
+32	s	122	8	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/355.mp3	De burde rette deres opmærksomhed mod fortiden	s	True	1	1.8002103999897372
+32	s	120	8	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/202.mp3	Hun forklarer hvordan vi skal binde buketterne	l	False	1	3.4731841999746393
+32	s	114	8	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/195.mp3	De har afvist at de vil uddele flere biler lige nu	s	True	1	3.385215199989034
+32	s	128	8	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/271.mp3	Det var en tid som prægede vores generation	l	False	1	1.5358753000036813
+32	s	117	8	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/191.mp3	Vi vil først spørge vores nabo om ændringerne	s	True	1	1.3266677999927197
+32	s	133	9	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/309.mp3	Han forsøger at opbygge et netværk og en portefølje	s	True	1	1.342646800010698
+32	s	136	9	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/273.mp3	Der er en leder der lovede os nogle forbedringer	l	False	1	0.9539542999991681
+32	s	138	9	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/340.mp3	Hun træner især sin mave og sine arme	s	True	1	1.2835535999911372
+32	s	131	9	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/186.mp3	Selskabet har faktisk publiceret otte artikler	l	False	1	0.7369247000024188
+32	s	137	9	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/165.mp3	Der er et par der har udarbejdet nogle huskeregler	s	True	1	1.6609304000157863
+32	s	140	9	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/177.mp3	I oktober skal vi nok standse byggeriet	l	False	1	1.0490494999976363
+32	s	135	9	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/78.mp3	Han var lettet fordi de havde underskrevet kontrakten	s	True	0	1.666463500005193
+32	s	143	9	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/311.mp3	De ville flytte al bagagen ned til stranden	l	False	1	1.530341799982125
+32	s	134	9	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/260.mp3	Det var klogt at sportsdirektøren indgik et forlig	s	True	1	1.6814249999879394
+32	s	142	9	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/161.mp3	I juli stod han selv for rengøringen i hjemmet	s	True	1	1.3879829999932554
+32	s	139	9	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/77.mp3	Det er en sejr som virkelig kan forene vores land	l	False	1	3.0281035999942105
+32	s	130	9	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/312.mp3	Vi forudså at vi ville opnå en forbedring	s	True	1	0.9102719999791589
+32	s	141	9	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/317.mp3	Han nævnte hvem der havde løst vores problem	s	True	1	1.6017130999825895
+32	s	129	9	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/72.mp3	Prisen hænger næsten altid sammen med efterspørgslen	l	False	0	0.8744107999955304
+32	s	132	9	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/84.mp3	Vi konkluderede at vi burde begynde madlavningen	l	False	1	3.5217124999908265
+32	s	144	9	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/326.mp3	Museet befinder sig i en park tæt ved søen	l	False	1	1.5545798999955878
+32	s	153	10	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/96.mp3	Der er kampagner der opfordrer til mindre forbrug	s	True	1	1.4256712999776937
+32	s	149	10	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/352.mp3	Han vidste at de skulle grave længe efter skatten	s	True	1	1.7242691999999806
+32	s	146	10	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/259.mp3	Vi har opsporet hvem der først oversatte sloganet	l	False	0	2.1780136000015773
+32	s	148	10	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/300.mp3	Vores magasin vil gerne trykke flere digte	s	True	0	0.3056302999902982
+32	s	152	10	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/306.mp3	Vi kan skræddersy en plan til jeres virksomhed	s	True	0	3.370097299979534
+32	s	154	10	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/217.mp3	I kan finde alle glassene bagerst i skabet	s	True	1	1.5023554000072181
+32	s	160	10	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/86.mp3	Der var medier der helst ville hylde regeringen	l	False	1	1.4287717000115663
+32	s	150	10	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/69.mp3	Alle flaskerne skal selvfølgelig indeholde øl	s	True	1	2.6627607000118587
+32	s	145	10	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/307.mp3	De havde valgt at inddrage alt personalet	l	False	0	1.520068599988008
+32	s	159	10	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/41.mp3	De har selv valgt hvem der skal tegne huset	l	False	1	1.5354399999778252
+32	s	157	10	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/232.mp3	Han har både drevet et flyselskab og et landbrug	s	True	1	1.1793758000130765
+32	s	158	10	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/266.mp3	De var meget ivrige fordi vi stemte på deres idé	s	True	1	1.3084966000169516
+32	s	155	10	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/60.mp3	I december lukkede de endelig stationen	l	False	1	1.259685900004115
+32	s	147	10	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/254.mp3	Hun har foreslået at vi også inviterer borgerne	s	True	0	0.19318530001328327
+32	s	156	10	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/76.mp3	Han opmuntrede os til at smage chokoladen	l	False	1	0.9049221999885049
+32	s	151	10	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/12.mp3	Det er dejligt hvis kommunen gerne vil støtte byggeriet	l	False	1	2.845620499982033
+32	s	163	11	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/155.mp3	Hun kan godt virke lidt kølig eller formel i starten	l	False	1	0.31835030001820996
+32	s	161	11	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/197.mp3	Der er en skuespiller der henviser til min hjemmeside	s	True	1	0.6488291000132449
+32	s	169	11	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/141.mp3	Det er kun pressen som anvender meningsmålingen	s	True	1	1.182150400010869
+32	s	170	11	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/120.mp3	Hun kunne selvfølgelig forvandle mælk til smør	s	True	1	1.6546937999955844
+32	s	176	11	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/246.mp3	Det var ærgerligt at jeg stadig sad på den post	l	False	1	1.1335850000032224
+32	s	172	11	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/121.mp3	De påpeger at de har orienteret deres kunder	l	False	1	2.1879106999840587
+32	s	162	11	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/16.mp3	For tiden fotograferer hun mest sygeplejersker	s	True	1	0.2810698999965098
+32	s	167	11	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/53.mp3	Det er min ven som har den blå campingvogn	s	True	0	1.1601461000100244
+32	s	166	11	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/336.mp3	Det er skønt at I vil overholde vores aftale	s	True	1	1.696584699995583
+32	s	164	11	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/135.mp3	Min far havde faktisk allerede iført sig dragten	l	False	1	0.6773472000204492
+32	s	173	11	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/178.mp3	Deres indsats sikrede dem et nyt mandat	s	True	1	1.2219259000266902
+32	s	174	11	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/257.mp3	Der er ret mange amerikanere der ejer en gård	s	True	1	1.1692092999874149
+32	s	175	11	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/192.mp3	Jeg kan selv vælge hvem der skal styre mit firma	l	False	1	1.2333206000039354
+32	s	171	11	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/212.mp3	Han havde overladt alle sine forretninger til datteren	l	False	1	2.158993199991528
+32	s	168	11	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/144.mp3	De bliver glade når deres favorit scorer	l	False	1	1.40810309999506
+32	s	165	11	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/112.mp3	Det var værten som pludselig forlod lejligheden	l	False	0	2.87714270001743
+32	s	180	12	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/164.mp3	Han havde gennemstegt og krydret pølserne	s	True	0	0.19508290002704598
+32	s	185	12	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/297.mp3	Jeg havde oplyst kunden om det præcise beløb	s	True	1	1.8326387000270188
+32	s	187	12	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/173.mp3	Hun er klog fordi hun selv kunne løse problemet	l	False	1	1.3424891000031494
+32	s	181	12	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/220.mp3	I marts giftede hun sig med en overlæge	s	True	1	0.835288699978264
+32	s	191	12	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/106.mp3	Der var nogle forskere der blandede sig i debatten	l	False	1	0.9127863000030629
+32	s	192	12	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/277.mp3	I begyndelsen skjulte han hunden på sit værelse	l	False	1	1.3957348999974784
+32	s	177	12	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/193.mp3	Det er godt at de vil lytte til vores klager	s	True	1	0.6105404999980237
+32	s	178	12	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/68.mp3	Han argumenterede for at vi skulle udgive en tegneserie	l	False	0	1.623580799991032
+32	s	190	12	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/15.mp3	Det er naturligt at ægteskabet former vores tilværelse	s	True	1	1.621306299988646
+32	s	183	12	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/124.mp3	Der var en overlæge der smilede til min kusine	s	True	0	1.3149947000201792
+32	s	184	12	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/280.mp3	Det er vores blad som skal vælge vinderen	l	False	1	0.6294745999912266
+32	s	186	12	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/251.mp3	Han lærte hvordan man kan indrette sin hverdag	s	True	1	1.5748614000040106
+32	s	188	12	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/142.mp3	De har muligvis skadet enten taget eller vinduerne	l	False	1	1.9473431999795139
+32	s	182	12	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/23.mp3	Ledelsen opdagede hvem der havde repareret lampen	s	True	1	1.6043362999917008
+32	s	179	12	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/323.mp3	Han har tjent og brugt en hel masse penge	l	False	1	0.6234617999871261
+32	s	189	12	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/215.mp3	Der var et barn der gerne ville hive i mit hår	s	True	1	2.5875519999826793
+32	s	201	13	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/89.mp3	Han har også lært hvordan man driver forretning	s	True	1	1.9066833000106271
+32	s	202	13	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/169.mp3	Hver eneste dag løfter de en hel masse kasser	s	True	1	1.939844999986235
+32	s	200	13	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/27.mp3	Det er regnen som næsten har ødelagt vores forsøg	l	False	1	1.051575799996499
+32	s	198	13	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/194.mp3	Borgmesteren tilbød os heldigvis et alternativ	s	True	1	1.6926310999842826
+32	s	197	13	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/75.mp3	På fredag skal vi rejse ned til et billigt hotel	s	True	1	1.6895613999804482
+32	s	195	13	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/37.mp3	Dyrlægen kiggede netop på dens stærke ben	l	False	1	0.2373881999810692
+32	s	194	13	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/11.mp3	Der var et marked der lå på det grønne område	s	True	1	0.7645184000139125
+32	s	196	13	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/214.mp3	Det vil enten begejstre eller irritere brugerne	l	False	1	0.9111230999988038
+32	s	204	13	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/287.mp3	I april skal jeg igen optræde sammen med mit kor	l	False	1	2.688793999986956
+32	s	193	13	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/152.mp3	En konsulent har hjulpet hende med statistikken	s	True	1	0.45456849999027327
+32	s	199	13	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/230.mp3	Hun har tilladt at vi ryger på vores kontor	s	True	0	0.5025791000225581
+32	s	205	13	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/337.mp3	Vi skal bære alle møblerne op på femte sal	s	True	1	1.4445019999984652
+32	s	203	13	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/31.mp3	Det her brød passer faktisk meget fint til salaten	l	False	1	4.094299000018509
+32	s	206	13	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/109.mp3	Hver måned afsætter de tyve kilo kartofler	s	True	1	1.3789633999986108
+32	s	207	13	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/211.mp3	På mandag kan vi svare på din henvendelse	l	False	1	0.8401747999887448
+32	s	208	13	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/330.mp3	Hun takkede igen sin onkel for mobiltelefonen	l	False	1	1.1992357000126503
+32	s	216	14	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/238.mp3	I går fungerede radioen kun om aftenen	l	False	1	4.123758299974725
+32	s	219	14	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/218.mp3	De vil meddele hvornår de tæller stemmerne	l	False	1	1.4607099000131711
+32	s	224	14	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/328.mp3	Det var hemmeligt at vi havde optaget en film	l	False	1	1.2861781000101473
+32	s	218	14	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/354.mp3	I anden halvleg skal vi satse mere på forsvar	s	True	1	1.535266099992441
+32	s	222	14	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/207.mp3	De er grundige når de behandler et lovforslag	s	True	1	1.1592747999820858
+32	s	209	14	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/176.mp3	Det er flot at det her initiativ overhovedet eksisterer	l	False	0	0.8972108000016306
+32	s	212	14	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/28.mp3	De diskuterede både revolutionen og dens betydning	s	True	0	0.24515159998554736
+32	s	217	14	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/162.mp3	De måtte faktisk bære skrivebordet helt hen til kirken	s	True	1	1.44119809998665
+32	s	220	14	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/26.mp3	Du registrerede vel at vi brugte alle dine materialer	l	False	1	1.6780414000095334
+32	s	223	14	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/149.mp3	Ugebladet citerede ham for den udtalelse	l	False	1	1.4573418000072706
+32	s	221	14	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/170.mp3	Brugerne kan henvende sig til vores afdeling	s	True	1	1.6472396999888588
+32	s	215	14	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/19.mp3	Det var vores lærer som var nået frem før halvlegen	l	False	1	3.262314799998421
+32	s	210	14	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/304.mp3	Det er meget vigtigt at de udbreder den information	l	False	0	1.371334299998125
+32	s	214	14	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/189.mp3	Der er ret mange dansere der går til badminton	s	True	1	1.5605344999930821
+32	s	213	14	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/103.mp3	Vi må antage at de vil udarbejde en konklusion	s	True	1	1.368367799994303
+32	s	211	14	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/134.mp3	Hun var meget kreativ da hun indrettede sit kontor	s	True	0	1.497367799980566
+32	s	226	15	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/223.mp3	Det var oppositionen som dominerede mødet	l	False	0	1.2106613999931142
+32	s	235	15	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/213.mp3	De hævder at hun altid overholder reglerne	l	False	1	1.862682400009362
+32	s	232	15	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/320.mp3	Den her vej leder jer direkte ind til centrum	l	False	1	1.1282998000096995
+32	s	229	15	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/182.mp3	Han var for hurtig da han planlagde turneringen	s	True	1	0.725079600000754
+32	s	236	15	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/279.mp3	De fremhæver at de forstår vores værdier	l	False	1	1.090284400008386
+32	s	233	15	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/236.mp3	Hun forstår hvorfor man skal inddrage børnene	s	True	1	1.5049254999903496
+32	s	231	15	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/360.mp3	Hun var populær fordi hun ville hæve niveauet	s	True	0	1.4828616000013426
+32	s	239	15	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/185.mp3	I morgen vil de åbenbart forstærke taget	l	False	1	1.663512900006026
+32	s	228	15	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/205.mp3	Hun sagde at hun gerne ville forberede vidnet	s	True	0	0.5297480000008363
+32	s	237	15	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/313.mp3	Det er et lys som kan brænde i tre døgn	s	True	1	1.4404205000028014
+32	s	225	15	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/42.mp3	Det var smart at pigerne arrangerede min fødselsdag	l	False	0	1.2455890999990515
+32	s	240	15	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/281.mp3	Hun genkendte både melodien og teksten	l	False	1	1.7400267999910284
+32	s	238	15	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/40.mp3	Det her nummer overraskede os under premieren	s	True	1	1.618454000010388
+32	s	234	15	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/344.mp3	Det var sjovt at hunden vendte sig mod en dame	s	True	1	1.6809494000044651
+32	s	227	15	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/204.mp3	Den her tegnestue har designet vores bibliotek	l	False	1	1.3424436000059359
+32	s	230	15	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/94.mp3	Det var en sønderjysk pige som scorede målet	s	True	1	1.1264244000194594
+32	s	248	16	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/63.mp3	De sammenlignede materialet med beton og stål	s	True	0	1.4816310000023805
+32	s	255	16	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/10.mp3	Han undrede sig over deres kreativitet og deres mod	s	True	0	1.4530424000113271
+32	s	245	16	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/115.mp3	Hun var meget seriøs mens retssagen foregik	s	True	1	1.188516599999275
+32	s	249	16	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/17.mp3	En revisor havde netop oprettet den for et ægtepar	s	True	1	1.5857207000080962
+32	s	250	16	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/321.mp3	Vi risikerer at de vil gennemgå vores regnskab	s	True	1	1.3977123000076972
+32	s	252	16	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/100.mp3	Det var forståeligt at anbefalingen imponerede køberen	l	False	1	1.9078219999792054
+32	s	256	16	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/318.mp3	Det er forståeligt at hun avancerede så hurtigt i graderne	l	False	1	1.0287671000114642
+32	s	242	16	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/199.mp3	Der var en gruppe der straks forlod biografen	s	True	1	0.679055500018876
+32	s	243	16	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/30.mp3	Vi var trygge fordi min bror havde anbefalet stedet	l	False	1	0.4007644999946933
+32	s	251	16	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/71.mp3	Hun bliver dygtig hvis hun træner hver morgen	l	False	1	1.5046819999988656
+32	s	241	16	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/203.mp3	I aften skal jeg optræde med mit orkester	s	True	1	0.9991143000079319
+32	s	244	16	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/175.mp3	Vi bestemmer selv hvordan vi foretager målingerne	l	False	1	0.9377461000112817
+32	s	246	16	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/129.mp3	På onsdag skal jeg ud og handle med en veninde	s	True	1	1.3870086999959312
+32	s	253	16	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/88.mp3	Vores stykke tiltalte faktisk en seriøs forfatter	s	True	1	1.7586386000039056
+32	s	254	16	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/180.mp3	Han havde fortjent både gevinsten og gaverne	s	True	1	1.022881499986397
+32	s	247	16	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/25.mp3	Under de betingelser vil vi gerne arbejde på skibet	s	True	0	1.09821369999554
+32	s	272	17	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/38.mp3	Der er et tysk par der har budt på villaen	l	False	1	1.4758569999830797
+32	s	264	17	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/138.mp3	Efter ferien kan vi rette vores fokus mod fremtiden	l	False	1	1.1532855999830645
+32	s	271	17	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/294.mp3	De burde fjerne de der skilte fra vores park	l	False	1	1.2782852000091225
+32	s	265	17	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/219.mp3	Det er muligt at tegningerne virker ret enkle	s	True	1	1.6520972999860533
+32	s	258	17	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/339.mp3	Det var politikerne som dominerede debatten	s	True	1	2.2594194999837782
+32	s	269	17	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/107.mp3	De bager faktisk kun rugbrød omkring jul	s	True	1	1.5539561999903526
+32	s	262	17	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/79.mp3	Min kollega glemte sin taske på biblioteket	s	True	1	1.346692899998743
+32	s	260	17	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/359.mp3	Der er mange økonomer der skriver om pension	l	False	1	0.2704986999742687
+32	s	263	17	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/104.mp3	Det er en teknisk fejl som har afbrudt programmet	s	True	0	1.5803552999859676
+32	s	267	17	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/65.mp3	Dagbladene beskæftiger sig med udviklingen i udlandet	s	True	0	1.8868928000156302
+32	s	270	17	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/81.mp3	Det er korrekt at månen bevæger sig gennem rummet	s	True	1	1.6377912999887485
+32	s	268	17	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/114.mp3	Der er kommuner der stadig tillader afstemninger	l	False	1	1.3246587000030559
+32	s	259	17	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/303.mp3	Hun vil vise os hvordan hun løste problemet	l	False	1	0.3848387000034563
+32	s	261	17	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/34.mp3	Hendes chauffør rakte hende en værdifuld ring	s	True	1	1.3748694000241812
+32	s	266	17	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/255.mp3	Det var et foto som skulle forestille hendes datter	s	True	1	1.3291976999898907
+32	s	257	17	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/187.mp3	Hun syntes at vi skulle variere spørgsmålene	l	False	0	0.46436790001462214
+32	s	274	18	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/242.mp3	Han ville fremstille sine påstande i radioen	l	False	0	0.06566700001712888
+32	s	280	18	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/58.mp3	Vi kan stadig huske hvad vi optog i studiet	s	True	0	3.3334642999980133
+32	s	279	18	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/61.mp3	Min mand råbte et eller andet til maleren	l	False	1	2.4960776999942027
+32	s	286	18	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/122.mp3	Det er en ide som kan fremme beskæftigelsen	s	True	1	1.7683881999982987
+32	s	273	18	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/48.mp3	Hun bliver ret begejstret når hun griber bolden	l	False	0	1.1541397999972105
+32	s	284	18	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/262.mp3	De indkøber for eksempel drikkevarer til forbrugerne	s	True	0	2.575337199989008
+32	s	288	18	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/140.mp3	Vi fastslog at vi gerne vil hjælpe turisterne	l	False	1	1.8108587000169791
+32	s	276	18	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/133.mp3	Der er mange følelser der minder om venskab	l	False	1	1.0147039000003133
+32	s	282	18	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/239.mp3	Forhandleren fristede os med italiensk is	s	True	1	1.690522199991392
+32	s	275	18	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/150.mp3	Det var lidt sjovt at skyen lignede en kanin	l	False	1	0.659765000018524
+32	s	277	18	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/113.mp3	Han betragter ofte de andre bilister eller trafikken	s	True	1	1.2564483000023756
+32	s	278	18	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/179.mp3	Jeg forventer at de renser cyklerne inden etapen	s	True	1	1.450990899989847
+32	s	285	18	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/123.mp3	Vi burde kende både sproget og traditionerne	s	True	1	1.4684458000119776
+32	s	283	18	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/125.mp3	Vi er optimistiske selvom vores anfører er stoppet	l	False	1	0.5638818000152241
+32	s	287	18	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/295.mp3	Vi har skrevet ned hvordan vi plejer at arbejde	l	False	1	2.0824846000177786
+32	s	281	18	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/171.mp3	Det er et hold som kan ændre superligaen	s	True	1	1.675203299993882
+32	s	301	19	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/33.mp3	Af princip lukker de ned for faglige diskussioner	s	True	1	1.6314070000080392
+32	s	294	19	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/67.mp3	De havde udsendt mailen til alle embedsmændene	l	False	0	0.28630200002226047
+32	s	295	19	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/258.mp3	Mit barnebarn løb frem og tilbage på det glatte gulv	s	True	0	1.682442399993306
+32	s	303	19	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/59.mp3	Det er interessant at turisterne må spise i bussen	l	False	1	1.5038992000045255
+32	s	298	19	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/21.mp3	Der er banker der udbetaler renter hvert kvartal	s	True	1	1.3287593999993987
+32	s	300	19	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/315.mp3	Jeg er grundig når jeg skriver en annonce	l	False	1	1.2315008000005037
+32	s	304	19	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/347.mp3	De gentog at man ikke må pille ved bilerne	l	False	1	1.0507151000201702
+32	s	297	19	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/224.mp3	Deres udspil fristede både mig og min chef	s	True	1	1.2629485999932513
+32	s	302	19	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/159.mp3	Jeg har hørt hvorfor han isolerede sit sommerhus	s	True	1	1.3316798000014387
+32	s	289	19	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/148.mp3	Jeg uddannede mig til pædagog efter folkeskolen	l	False	0	3.065541199990548
+32	s	299	19	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/32.mp3	Det er positivt at flertallet kan påvirke samfundet	l	False	1	1.1269603999971878
+32	s	290	19	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/153.mp3	Vi vil gerne fejre at vi skal på ferie i morgen	s	True	1	0.7389880000264384
+32	s	293	19	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/334.mp3	Der var en dreng der havde pustet balloner op	s	True	1	1.584873100015102
+32	s	291	19	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/14.mp3	De gættede på hvem der først ville springe ned fra scenen	l	False	1	0.3934767000027932
+32	s	292	19	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/286.mp3	Det er sandt at jeg respekterer mine kollegaer	l	False	1	1.6991907999909017
+32	s	296	19	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/299.mp3	Det er kun retten som kan dømme i sagen	l	False	1	1.2926289000024553
+32	s	313	20	9	3	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/43.mp3	I oktober modtog vi en spændende ansøgning	s	True	1	1.242516300000716
+32	s	309	20	5	2	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/90.mp3	Det er klart at pressen vil foretrække en sejr	s	True	1	1.213518699980341
+32	s	307	20	3	1	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/119.mp3	På søndag skal vi nok fordele alle opgaverne	s	True	0	1.2183978000248317
+32	s	308	20	4	1	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/358.mp3	Hun kom både til en koncert og til en premiere	s	True	0	1.4775257000001147
+32	s	306	20	2	1	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/82.mp3	Under dansen smed en herre sin hat op i luften	l	False	0	1.5986134999839123
+32	s	319	20	15	4	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/216.mp3	Vi var rolige selvom vi havde sparet på sikkerheden	l	False	1	1.1091835999977775
+32	s	316	20	12	3	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/325.mp3	Hun var meget opmærksom når hun lavede pasta	l	False	1	1.9394847999792546
+32	s	312	20	8	2	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/338.mp3	De tror vist at vi vil hilse på statsministeren	s	True	0	1.6636454999970738
+32	s	315	20	11	3	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/283.mp3	Han var vågen da hans kollega bankede på ruden	l	False	1	1.0889539000054356
+32	s	320	20	16	4	hvisket	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/329.mp3	I næste runde kan de kvalificere sig til superligaen	l	False	1	0.9085930000001099
+32	s	305	20	1	1	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/147.mp3	Han havde accepteret at de forandrede spillet	s	True	1	1.9108856999955606
+32	s	314	20	10	3	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/341.mp3	Der er få kommuner der vil skærpe kontrollen	s	True	1	1.9623133999994025
+32	s	317	20	13	4	tale	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/235.mp3	De har åbnet et plejehjem på min gade	s	True	1	2.045610900007887
+32	s	310	20	6	2	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/206.mp3	Han smilede og lo altid ad deres vittigheder	s	True	1	1.6986539000063203
+32	s	318	20	14	4	hvisket	True	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/hvisket/99.mp3	Vi fornemmede hvem der kunne bruge mere papir	s	True	1	1.388567799993325
+32	s	311	20	7	2	tale	False	C:/Users/Søren/Desktop/EM2-Færdigt-Forsøg/Run/audio/tale/263.mp3	Han hævdede rent faktisk at han ejede tre lejligheder	l	False	1	2.320025600027293
