@@ -1,0 +1,775 @@
+---
+title: "Analyse: Genkendelse af hvisket vs. normal tale"
+subtitle: "Effortful listening målt med accuracy, RT og d'"
+author: "Kristina, Søren og Ida"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    number_sections: true
+    code_folding: show
+---
+
+```{=html}
+<!--
+OPBYGNING
+- Hver sektion har: Formål -> Hvad analysen/figuren skal vise -> Funktioner -> kode.
+- Alle valg (eksklusionsgrænser, forventet antal trials, lydstyrke i dB) står samlet i "Parametre".
+- Rækkefølgen i datafilen = præsentationsrækkefølgen (kolonnen "trial" er IKKE, fordi den
+  blev tildelt før blokkene blev blandet). Derfor laves kolonnen "order" i preprocessing.
+-->
+```
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+```
+
+# Opsætning
+
+```{r packages}
+library(DHARMa)
+library(tidyverse)
+library(rstatix)
+library(psych)
+library(lme4)
+library(lmerTest)
+library(emmeans)
+library(psyphy)
+
+if (requireNamespace("rstudioapi", quietly = TRUE) && rstudioapi::isAvailable())
+  setwd(dirname(rstudioapi::getSourceEditorContext()$path))
+
+set.seed(2026)
+```
+
+## Parametre
+
+```{r parameters}
+N_TRIALS_EXPECTED <- 320   # trials pr. deltager i hovedforsøget
+N_PARTS           <- 4     # forsøget er delt i 4 dele
+
+# Eksklusion (besluttet før data blev analyseret)
+RT_MIN_MS <- 200   # hurtigere svar = anticipation
+SD_LIMIT  <- 3     # trials > 3 SD over deltagerens egen gennemsnitlige log-RT fjernes
+ACC_MIN   <- 0.60  # deltagere under 60 % korrekt i den letteste betingelse ekskluderes
+
+# Lydstyrke: volume-niveau (1-4) -> værdi brugt som numerisk x-akse.
+LOUDNESS_DB <- c(`1` = 4, `2` = 8, `3` = 12, `4` = 16)
+```
+
+Trials uden svar inden for 5 s, trials med RT under 200 ms (anticipationer) og trials med log-RT mere end 3 SD over deltagerens eget gennemsnit blev fjernet. Deltagere med under 60 % korrekte svar i den letteste betingelse (normal tale, højeste lydstyrke) blev ekskluderet, da det indikerer, at opgaven ikke blev løst. Kriterierne blev fastlagt før dataanalysen.
+
+------------------------------------------------------------------------
+
+# Indlæs data
+
+```{r load-data}
+# Sætningskorpus
+dast <- read.csv("DAST2.csv")
+
+dast_small <- dast %>%
+  mutate(sentence_id = as.character(Sentence)) %>%
+  select(sentence_id, Words) %>%
+  rename(sample_words = Words)
+
+# Alle datafiler; tomme filer (afbrudte kørsler) springes over
+files <- list.files("data", pattern = "\\.tsv$", full.names = TRUE)
+files <- files[file.size(files) > 0]
+
+# Deltager ID
+df <- files %>%
+  read_tsv(col_types = cols(.default = "c"), id = "source_file") %>%
+  type_convert() %>%
+  mutate(deltager = str_extract(basename(source_file), "^\\d+"))
+
+# Tjek: antal trials pr. deltager
+trial_check <- df %>%
+  count(deltager, name = "n_trials") %>%
+  mutate(ok = n_trials == N_TRIALS_EXPECTED) %>%
+  arrange(as.numeric(deltager))
+
+knitr::kable(trial_check, caption = "Antal trials pr. deltager")
+
+if (any(!trial_check$ok))
+  warning("Nogle deltagere har ikke ", N_TRIALS_EXPECTED, " trials - tjek tabellen ovenfor.")
+```
+
+------------------------------------------------------------------------
+
+# Datarensning og preprocessing
+
+## Variabler og faktorer
+
+Variablerne gives de rigtige navne og typer. Vi laver de afledte variabler, som resten af analysen bygger på.
+
+```{r variables}
+df <- df %>%
+  rename(participant = deltager,
+         speech_type = stemme,
+         correct     = korrekt,
+         yes_key     = ja_tast,
+         key         = tast,
+         answer      = svar) %>%
+
+  # Præsentationsrækkefølge
+  group_by(participant) %>%
+  mutate(order = row_number(),
+         part  = ceiling(order / max(order) * N_PARTS)) %>%
+  ungroup() %>%
+
+  mutate(
+    said_yes    = case_when(key == yes_key ~ 1,
+                            key != yes_key ~ 0),          # NA ved timeout
+    loudness    = unname(LOUDNESS_DB[as.character(volume)]),
+    sentence_id = str_extract(basename(sample), "^\\d+")
+  ) %>%
+
+  left_join(dast_small, by = "sentence_id") %>%
+
+  mutate(
+    speech_type = factor(speech_type, levels = c("tale", "hvisket")),
+    loudness_f  = factor(loudness),
+    congruent   = factor(as.logical(as.character(congruent)),
+                         levels = c(TRUE, FALSE),
+                         labels = c("kongruent", "inkongruent")),
+    timeout     = is.na(rt) | is.na(key),     # intet svar inden for MAX_RT
+    rt_ms       = rt * 1000,                  # PsychoPy gemmer RT i sekunder, laves til ms
+    n_words     = str_count(probe, "\\S+")
+  )
+
+# Trials med sætninger, der ikke længere er i DAST2.csv
+removed_sentences <- df %>%
+  filter(is.na(sample_words)) %>%
+  distinct(sentence_id) %>%
+  pull(sentence_id)
+
+n_removed_sentence_trials <- sum(is.na(df$sample_words))
+
+cat("Fjernede sætninger:", paste(removed_sentences, collapse = ", "), "\n",
+    "Trials fjernet:", n_removed_sentence_trials, "\n")
+
+df <- df %>% filter(!is.na(sample_words))
+
+# Tjek: ingen NA i nøglevariabler
+stopifnot(sum(is.na(df$speech_type)) == 0,
+          sum(is.na(df$congruent)) == 0,
+          sum(is.na(df$loudness)) == 0)
+
+glimpse(df)
+```
+
+## Eksklusion af trials og deltagere
+
+-   **Trials kriterier:** timeout (intet svar inden for 5 s), RT \< `r RT_MIN_MS` ms, eller log-RT \> `r SD_LIMIT` SD over deltagerens eget gennemsnit
+-   **Deltagere kriterie:** under `r ACC_MIN * 100` % korrekt i den letteste betingelse (normal tale, højeste lydstyrke)
+
+```{r exclusion}
+# --- Trial-niveau ---
+df <- df %>%
+  mutate(too_fast = !timeout & rt_ms < RT_MIN_MS) %>%
+  group_by(participant) %>%
+  mutate(
+    log_rt   = if_else(timeout | too_fast, NA_real_, log(rt_ms)),
+    rt_z     = (log_rt - mean(log_rt, na.rm = TRUE)) / sd(log_rt, na.rm = TRUE),
+    too_slow = coalesce(rt_z > SD_LIMIT, FALSE)
+  ) %>%
+  ungroup() %>%
+  mutate(exclude_trial = timeout | too_fast | too_slow) #VIGTIG
+
+# --- Deltager-niveau: accuracy i letteste betingelse ---
+easy_acc <- df %>%
+  filter(!exclude_trial,
+         speech_type == "tale",
+         loudness == max(loudness)) %>%
+  group_by(participant) %>%
+  summarise(acc_easy = mean(correct), n_easy = n(), .groups = "drop") %>%
+  mutate(exclude_participant = acc_easy < ACC_MIN)
+
+excluded_participants <- easy_acc %>% filter(exclude_participant) %>% pull(participant) #VIGTIG
+
+# --- Rapport/overblik ---
+n_trials_raw <- nrow(df) + n_removed_sentence_trials   # alle trials før noget blev fjernet
+
+n_trials_removed <- n_removed_sentence_trials + sum(df$exclude_trial) + (length(excluded_participants)*320)
+
+n_trials_total <- n_trials_raw - n_trials_removed
+
+exclusion_report <- tibble(
+  kriterium = c("Antal deltagere",
+                "Antal trials før eksklusion",
+                "Sætning udgået af stimulussæt",
+                "Timeout",
+                "For hurtig (< RT_MIN)",
+                "For langsom (> SD_LIMIT)",
+                "Trials fjernet pga. RT/timeout i alt",
+                "Deltagere ekskluderet",
+                "Trials fjernet i alt",
+                "Antal trials efter eksklusion"),
+  antal = c(32,
+            n_trials_raw,
+            n_removed_sentence_trials,
+            sum(df$timeout),
+            sum(df$too_fast),
+            sum(df$too_slow),
+            sum(df$exclude_trial),
+            length(excluded_participants),
+            n_trials_removed,
+            nrow(df_clean)),
+  andel = c(32 / n_distinct(df$participant),
+            n_trials_raw / n_trials_raw,
+            n_removed_sentence_trials / n_trials_raw,
+            sum(df$timeout)       / nrow(df),
+            sum(df$too_fast)      / nrow(df),
+            sum(df$too_slow)      / nrow(df),
+            sum(df$exclude_trial) / nrow(df),
+            length(excluded_participants) / n_distinct(df$participant),
+            n_trials_removed / n_trials_raw,
+            nrow(df_clean) / n_trials_raw)
+)
+
+knitr::kable(exclusion_report, digits = 3, caption = "Eksklusion")
+
+df %>%
+  group_by(speech_type, loudness) %>%
+  summarise(fjernet = sum(exclude_trial), andel = mean(exclude_trial), .groups = "drop") %>%
+  knitr::kable(digits = 3, caption = "Fjernede trials pr. betingelse (RT/timeout)")
+
+# --- Endeligt datasæt ---
+df_clean <- df %>%
+  filter(!exclude_trial, !participant %in% excluded_participants)
+
+# Kun korrekte svar til RT-analyser
+df_rt <- df_clean %>%
+  filter(correct == 1) %>%
+  mutate(n_words_c = as.numeric(scale(n_words)))
+```
+
+------------------------------------------------------------------------
+
+# Deskriptiv statistik
+
+```{r descriptives}
+# Overblik pr. deltager (rådata før eksklusion)
+participant_summary <- df %>%
+  group_by(participant) %>%
+  summarise(
+    n_trials  = n(),
+    n_timeout = sum(timeout),
+    accuracy  = mean(correct[!timeout]),
+    median_rt = median(rt_ms[!timeout & correct == 1]),
+    .groups = "drop"
+  ) %>%
+  left_join(easy_acc %>% select(participant, acc_easy), by = "participant") %>%
+  arrange(as.numeric(participant))
+
+knitr::kable(participant_summary, digits = 2,
+             caption = "Overblik pr. deltager (rådata; RT = median af korrekte svar, ms)")
+
+# pr. deltager x betingelse
+cond_participant <- df_clean %>%
+  group_by(participant, speech_type, loudness, congruent) %>%
+  summarise(
+    accuracy  = mean(correct),
+    median_rt = median(rt_ms[correct == 1]),
+    n         = n(),
+    .groups = "drop"
+  )
+
+# på tværs af deltagere
+cond_group <- cond_participant %>%
+  group_by(speech_type, loudness, congruent) %>%
+  summarise(
+    mean_acc      = mean(accuracy),
+    se_acc        = sd(accuracy) / sqrt(n()),
+    mean_rt       = mean(median_rt, na.rm = TRUE),
+    se_rt         = sd(median_rt, na.rm = TRUE) / sqrt(sum(!is.na(median_rt))),
+    n_participant = n(),
+    .groups = "drop"
+  )
+
+# Tabeller: gennemsnit (SE), én kolonne pr. lydstyrke
+acc_table <- cond_group %>%
+  mutate(celle = sprintf("%.2f (%.2f)", mean_acc, se_acc)) %>%
+  select(speech_type, congruent, loudness, celle) %>%
+  pivot_wider(names_from = loudness, values_from = celle, names_prefix = "Loud ")
+
+knitr::kable(acc_table, caption = "Accuracy: gennemsnit (SE)")
+
+rt_table <- cond_group %>%
+  mutate(celle = sprintf("%.0f (%.0f)", mean_rt, se_rt)) %>%
+  select(speech_type, congruent, loudness, celle) %>%
+  pivot_wider(names_from = loudness, values_from = celle, names_prefix = "Loud ")
+
+knitr::kable(rt_table, caption = "RT (ms, korrekte svar): gennemsnit af deltagermedianer (SE)")
+```
+
+------------------------------------------------------------------------
+
+# Accuracy
+
+```{r accuracy-plot}
+acc_pp <- df_clean %>%
+  group_by(participant, speech_type, loudness) %>%
+  summarise(accuracy = mean(correct), .groups = "drop")
+
+pd <- position_dodge(width = 0.6)
+
+ggplot(acc_pp, aes(x = loudness, y = accuracy, colour = speech_type, group = speech_type)) +
+  stat_summary(fun = mean, geom = "line", position = pd) +
+  stat_summary(fun.data = mean_se, geom = "pointrange", position = pd) +
+  geom_hline(yintercept = 0.5, linetype = "dashed", colour = "grey50") +
+  scale_x_continuous(breaks = unname(LOUDNESS_DB)) +
+  coord_cartesian(ylim = c(0.4, 1)) +
+  labs(x = "Loudness", y = "Accuracy rate", colour = "Speech type",
+       title = "Accuracy by loudness and speech type") +
+  theme_bw() +
+  scale_colour_brewer(palette = "Paired", direction = -1,
+                      labels = c(tale = "Speech", hvisket = "Whispered")) +
+  annotate("text", x = 5, y = 0.52, label = "Chance level", colour = "grey50", size = 2.5)
+
+# Opdelt på kongruent / inkongruent
+ggplot(cond_participant, aes(x = loudness, y = accuracy, colour = speech_type, group = speech_type)) +
+  stat_summary(fun = mean, geom = "line", position = pd) +
+  stat_summary(fun.data = mean_se, geom = "pointrange", position = pd) +
+  geom_hline(yintercept = 0.5, linetype = "dashed", colour = "grey50") +
+  scale_x_continuous(breaks = unname(LOUDNESS_DB)) +
+  facet_wrap(~ congruent,
+             labeller = as_labeller(c(kongruent   = "Congruent",
+                                      inkongruent = "Incongruent"))) +
+  labs(x = "Loudness", y = "Accuracy rate", colour = "Speech type") +
+  theme_bw() +
+  scale_colour_brewer(palette = "Paired", direction = -1,
+                      labels = c(tale = "Speech", hvisket = "Whispered")) +
+  annotate("text", x = 6, y = 0.52, label = "Chance level", colour = "grey50", size = 2.5)
+```
+
+------------------------------------------------------------------------
+
+# Signal detection: d' og kriterium (c)
+
+| Begreb           | Betydning                                   |
+|------------------|---------------------------------------------|
+| Hit              | "ja/samme" på en **kongruent** trial        |
+| False alarm (FA) | "ja/samme" på en **inkongruent** trial      |
+| d'               | `qnorm(hit_rate) - qnorm(fa_rate)`          |
+| c (kriterium)    | `-0.5 * (qnorm(hit_rate) + qnorm(fa_rate))` |
+
+```{r sdt}
+sdt <- df_clean %>%
+  group_by(participant, speech_type, loudness, loudness_f) %>%
+  summarise(
+    n_signal = sum(congruent == "kongruent"),
+    hits     = sum(said_yes[congruent == "kongruent"]),
+    n_noise  = sum(congruent == "inkongruent"),
+    fas      = sum(said_yes[congruent == "inkongruent"]),
+    .groups = "drop"
+  ) %>%
+  mutate(
+    hit_rate = (hits + 0.5) / (n_signal + 1),
+    fa_rate  = (fas + 0.5) / (n_noise + 1),
+    dprime   = qnorm(hit_rate) - qnorm(fa_rate),
+    crit     = -0.5 * (qnorm(hit_rate) + qnorm(fa_rate))
+  )
+
+# Figur: d' og c side om side
+sdt %>%
+  pivot_longer(c(dprime, crit), names_to = "mål", values_to = "værdi") %>%
+  mutate(mål = recode(mål, dprime = "d'", crit = "Criterion c")) %>%
+  ggplot(aes(x = loudness, y = værdi, colour = speech_type, group = speech_type)) +
+  stat_summary(fun = mean, geom = "line", position = pd) +
+  stat_summary(fun.data = mean_se, geom = "pointrange", position = pd) +
+  geom_hline(yintercept = 0, linetype = "dashed", colour = "grey50") +
+  scale_x_continuous(breaks = unname(LOUDNESS_DB)) +
+  facet_wrap(~ mål, scales = "free_y") +
+  labs(x = "Loudness", y = NULL, colour = "Speech type") +
+  theme_bw() +
+  scale_colour_brewer(palette = "Paired", direction = -1,
+                      labels = c(tale = "Speech", hvisket = "Whispered"))
+```
+
+```{r sdt-models, warning=TRUE}
+# LMM på d' (én værdi pr. deltager x betingelse)
+m_dprime <- lmer(dprime ~ speech_type * loudness_f + (1 | participant), data = sdt)
+anova(m_dprime)                                  # F-tests (Satterthwaite)
+emmeans(m_dprime, pairwise ~ speech_type | loudness_f)
+
+# LMM på c (én værdi pr. deltager x betingelse)
+m_crit <- lmer(crit ~ speech_type * loudness_f + (1 + speech_type | participant), data = sdt)
+anova(m_crit)
+```
+
+```{r}
+# Eksplorative analyse
+# Er d' signifikant højere end 0 ved laveste lydstyrke?
+sdt %>%
+  filter(loudness == min(loudness)) %>%
+  group_by(speech_type) %>%
+  summarise(mean_dprime = mean(dprime),
+            t = t.test(dprime, mu = 0)$statistic,
+            p = t.test(dprime, mu = 0)$p.value,
+            .groups = "drop")
+
+# Ekstra check
+isSingular(m_dprime)   # FALSE = ok, TRUE = forenkl
+VarCorr(m_dprime)      # se Std.Dev og Corr
+```
+
+------------------------------------------------------------------------
+
+# Reaktionstid (RT)
+
+> NB: RT måles fra tekst-proben, altså *efter* lyden. RT afspejler derfor sammenligning og beslutning, ikke selve lytningen i realtid.
+
+## Fordeling
+
+RT-fordelingen for korrekte svar. Højreskævheden er argumentet for at log-transformere RT i modellen.
+
+```{r rt-distribution}
+ggplot(df_rt, aes(x = rt_ms, fill = speech_type)) +
+  geom_density(alpha = 0.4) +
+  #scale_x_log10() +
+  labs(x = "RT (ms, log scale)", y = "Density", fill = "Speech type",
+       title = "RT distribution, correct responses") +
+  theme_bw() +
+  scale_fill_brewer(palette = "Paired", direction = -1,
+                    labels = c(tale = "Speech", hvisket = "Whispered"))
+```
+
+## RT pr. betingelse
+
+```{r rt-plot}
+rt_pp <- df_rt %>%
+  group_by(participant, speech_type, loudness) %>%
+  summarise(median_rt = median(rt_ms), .groups = "drop")
+
+ggplot(rt_pp, aes(x = loudness, y = median_rt, colour = speech_type, group = speech_type)) +
+  stat_summary(fun = mean, geom = "line", position = pd) +
+  stat_summary(fun.data = mean_se, geom = "pointrange", position = pd) +
+  scale_x_continuous(breaks = unname(LOUDNESS_DB)) +
+  labs(x = "Loudness", y = "Median-RT (ms)", colour = "Speech type",
+       title = "Reaction time by loudness and speech type") +
+  theme_bw() +
+    scale_colour_brewer(palette = "Paired", direction = -1,
+                      labels = c(tale = "Speech", hvisket = "Whispered"))
+```
+
+------------------------------------------------------------------------
+
+# GLMM: accuracy
+
+Hovedanalysen. Test effekten af taletype, lydstyrke og deres interaktion på trial-niveau. Random effects for deltager og sætning.
+
+**Model:**
+
+`correct ~ speech_type * loudness_f + congruent + (1 | participant) + (1 | sentence_id)`
+
+Vores kode bruger treatment coding (tale, laveste lydstyrke og kongruent = reference). Hovedkonklusionerne trækkes derfor fra likelihood-ratio-tests, ikke direkte fra `summary()`.
+
+```{r glmm-accuracy, warning=TRUE}
+ctrl <- glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e5))
+
+m_acc_full <- glmer(
+  correct ~ speech_type * loudness_f + congruent +
+    (1 | participant) + (1 | sentence_id),
+  family = binomial, data = df_clean, control = ctrl
+)
+summary(m_acc_full)
+
+# Likelihood-ratio-test for interaktionen
+m_acc_noint <- update(m_acc_full, . ~ . - speech_type:loudness_f)
+anova(m_acc_noint, m_acc_full)
+
+# Likelihood-ratio-test for hovedeffekten af taletype (model uden taletype overhovedet)
+m_acc_nospeech <- update(m_acc_noint, . ~ . - speech_type)
+anova(m_acc_nospeech, m_acc_noint)
+
+# Likelihood-ratio-test for hovedeffekten af loudness (model uden loudness overhovedet)
+m_acc_noloud <- update(m_acc_noint, . ~ . - loudness_f)
+anova(m_acc_noloud, m_acc_noint)
+
+# Kontraster: tale vs. hvisk ved hver lydstyrke
+emm_acc <- emmeans(m_acc_full, ~ speech_type | loudness_f, type = "response")
+emm_acc                 # estimerede sandsynligheder for korrekt svar
+pairs(emm_acc)          # odds ratios (tale / hvisket) pr. lydstyrke
+```
+
+```{r glmm-accuracy-check, warning=TRUE}
+isSingular(m_acc_full)   # TRUE = en varianskomponent er (næsten) 0
+VarCorr(m_acc_full)
+
+# Den gamle GLMM med random slope
+m_acc_full2 <- glmer(
+  correct ~ speech_type * loudness_f + congruent +
+    (1 + speech_type | participant) + (1 | sentence_id),
+  family = binomial, data = df_clean, control = ctrl
+)
+
+isSingular(m_acc_full2)
+VarCorr(m_acc_full2)
+```
+
+------------------------------------------------------------------------
+
+# LMM: reaktionstid
+
+Test af effekten af taletype, lydstyrke og deres interaktion på trial-niveau med RT (kun korrekte svar) som afhængig variabel.
+
+**Model:**
+
+`log(rt_ms) ~ speech_type * loudness_f + congruent + n_words_c + (1 + speech_type | participant) + (1 | sentence_id)`
+
+```{r lmm-rt, warning=TRUE}
+m_rt_full <- lmer(
+  log(rt_ms) ~ speech_type * loudness_f + congruent + n_words_c +
+    (1 + speech_type | participant) + (1 | sentence_id),
+  data = df_rt
+)
+summary(m_rt_full)
+anova(m_rt_full)                       # F-tests (Satterthwaite)
+
+# Kontraster tilbagetransformeret til ms
+emm_rt <- emmeans(m_rt_full, ~ speech_type | loudness_f, type = "response")
+emm_rt                  # estimeret RT i ms
+pairs(emm_rt)           # forholdet tale / hvisket pr. lydstyrke
+```
+
+```{r lmm-rt-check, warning=TRUE}
+isSingular(m_rt_full)
+VarCorr(m_rt_full)
+
+# QQ-plot der viser tegn på gæt eller tastefejl, trods trials under 200 ms fjernes
+par(mfrow = c(1, 2))
+qqnorm(resid(m_rt_full)); qqline(resid(m_rt_full))
+plot(fitted(m_rt_full), resid(m_rt_full), xlab = "Fitted", ylab = "Residual")
+abline(h = 0, lty = 2)
+par(mfrow = c(1, 1))
+```
+
+------------------------------------------------------------------------
+
+# Psykometrisk funktion
+
+Tærsklen defineres som den lydstyrke, hvor d' = 1.
+
+```{r psychometric-dprime}
+D_CRIT <- 1   # tærskelkriterium
+
+# Lineært fit pr. deltager x taletype
+dprime_fits <- sdt %>%
+  group_by(participant, speech_type) %>%
+  summarise(
+    intercept = coef(lm(dprime ~ loudness))[1],
+    slope     = coef(lm(dprime ~ loudness))[2],
+    .groups = "drop"
+  ) %>%
+  mutate(threshold = (D_CRIT - intercept) / slope)
+
+# Tjek: urealistiske tærskler (fx hvis hældningen er ~0 eller negativ)
+# Resultat: Alle tærskler er fornuftige
+dprime_fits %>% filter(slope <= 0 | threshold < min(sdt$loudness) - 10 |
+                       threshold > max(sdt$loudness) + 10)
+
+# Gennemsnit pr. taletype (tabel)
+dprime_fits %>%
+  group_by(speech_type) %>%
+  summarise(mean_threshold = mean(threshold), se_threshold = sd(threshold) / sqrt(n()),
+            mean_slope = mean(slope), se_slope = sd(slope) / sqrt(n()),
+            .groups = "drop") %>%
+  knitr::kable(digits = 2, caption = "Tærskel (lydstyrke ved d' = 1) og hældning pr. taletype")
+
+# Parrede sammenligninger: tale vs. hvisk inden for samme deltager
+fits_wide <- dprime_fits %>%
+  select(participant, speech_type, threshold, slope) %>%
+  pivot_wider(names_from = speech_type, values_from = c(threshold, slope))
+
+t.test(fits_wide$threshold_hvisket, fits_wide$threshold_tale, paired = TRUE)
+t.test(fits_wide$slope_hvisket,     fits_wide$slope_tale,     paired = TRUE)
+
+# Figur: linjen gennem tærskel, d' = 1
+mean_lines <- dprime_fits %>%
+  group_by(speech_type) %>%
+  summarise(intercept = mean(intercept), slope = mean(slope), .groups = "drop") %>%
+  mutate(threshold = (D_CRIT - intercept) / slope)
+
+ggplot(sdt, aes(x = loudness, y = dprime, colour = speech_type)) +
+  geom_hline(yintercept = D_CRIT, linetype = "dotted", colour = "grey50") +
+  stat_summary(fun.data = mean_se, geom = "pointrange", position = pd) +
+  geom_abline(data = mean_lines, aes(intercept = intercept, slope = slope, colour = speech_type)) +
+  geom_vline(data = mean_lines, aes(xintercept = threshold, colour = speech_type),
+             linetype = "dashed") +
+  scale_x_continuous(breaks = unname(LOUDNESS_DB)) +
+  scale_colour_brewer(palette = "Paired", direction = -1,
+                      labels = c(tale = "Speech", hvisket = "Whispered")) +
+  labs(x = "Loudness", y = "d'", colour = "Speech type",
+       title = "Psychometric function based on d'",
+       subtitle = "Dashed vertical lines = mean threshold (d' = 1)") +
+  theme_bw()
+```
+
+------------------------------------------------------------------------
+
+# Eksplorative analyser
+
+## Position af det byttede ord
+
+**`m_pos_lin`:** lineær effekt (lettere eller sværere at opdage ombytningen i den ene ende af sætningen).
+
+**`m_pos_int`:** Er positionseffekten forskellig for hvisk og tale?
+
+```{r swap-position}
+# Find position af første ord, der er forskelligt mellem original og probe
+word_diff <- function(original, probe) {
+  clean <- function(x) {
+    x %>% str_to_lower() %>% str_remove_all("[[:punct:]]") %>% str_squish() %>%
+      str_split(" ") %>% pluck(1)
+  }
+  o <- clean(original)
+  p <- clean(probe)
+  n <- min(length(o), length(p))
+  diff <- which(o[seq_len(n)] != p[seq_len(n)])
+  tibble(
+    n_words_orig = length(o),
+    swap_pos     = if (length(diff) > 0) diff[1] else NA_integer_,
+    n_diff       = length(diff) + abs(length(o) - length(p))   # antal ord der er forskellige
+  )
+}
+
+# Beregn én gang pr. unik sætning/probe (hurtigere end pr. trial)
+swap_info <- df_clean %>%
+  filter(congruent == "inkongruent") %>%
+  distinct(sentence_id, sample_words, probe) %>%
+  mutate(res = map2(sample_words, probe, word_diff)) %>%
+  unnest(res) %>%
+  mutate(
+    swap_rel = (swap_pos - 1) / (n_words_orig - 1),           # 0 = første ord, 1 = sidste
+    swap_bin = cut(swap_rel, breaks = c(-Inf, 1/3, 2/3, Inf),
+                   labels = c("Start", "Middle", "End"))
+  )
+
+# Tjek: forventet er præcis 1 forskelligt ord pr. sætning og ingen NA
+count(swap_info, n_diff)
+sum(is.na(swap_info$swap_pos))
+
+df_incong <- df_clean %>%
+  filter(congruent == "inkongruent") %>%
+  left_join(swap_info %>% select(sentence_id, probe, swap_pos, swap_rel, swap_bin, n_diff),
+            by = c("sentence_id", "probe")) %>%
+  filter(!is.na(swap_pos)) %>%
+  mutate(swap_rel_c = swap_rel - 0.5)                         # centreret: 0 = midt i sætningen
+
+# Fordeling af positioner (er der nok data i hver kategori?)
+count(df_incong, swap_bin)
+```
+
+```{r swap-position-plot}
+pos_pp <- df_incong %>%
+  group_by(participant, speech_type, swap_bin) %>%
+  summarise(accuracy = mean(correct), .groups = "drop")
+
+ggplot(pos_pp, aes(x = swap_bin, y = accuracy, colour = speech_type, group = speech_type)) +
+  stat_summary(fun = mean, geom = "line", position = pd) +
+  stat_summary(fun.data = mean_se, geom = "pointrange", position = pd) +
+  geom_hline(yintercept = 0.5, linetype = "dashed", colour = "grey50") +
+  labs(x = "Position of swapped word", y = "Accuracy rate (swap detected)",
+       colour = "Speech type", title = "Accuracy by position of the swapped word") +
+  theme_bw() +
+  scale_colour_brewer(palette = "Paired", direction = -1, labels= c(tale = "Speech", hvisket = "Whispered") ) +
+  annotate("text", x = 0.8, y = 0.52, label = "Chance level", colour = "grey50", size = 2.5)
+```
+
+```{r}
+# model uden position
+m_pos0 <- glmer(
+  correct ~ speech_type * loudness_f +
+    (1 | participant) + (1 | sentence_id),
+  family = binomial, data = df_incong, control = ctrl
+)
+
+# lineær effekt af position (start vs. slut)
+m_pos_lin <- update(m_pos0, . ~ . + swap_rel_c)
+anova(m_pos0, m_pos_lin)
+summary(m_pos_lin)   # fortegn på swap_rel_c (tale): negativ = sværere jo senere ordet står
+
+# er positionseffekten forskellig for tale og hvisk? ---
+m_pos_lin_int <- update(m_pos_lin, . ~ . + speech_type:swap_rel_c)
+anova(m_pos_lin, m_pos_lin_int)
+
+# Hældning for position pr. taletype (dvs. både tale og hvisket)
+emtrends(m_pos_lin_int, ~ speech_type, var = "swap_rel_c")
+```
+
+## Drift diffusion model: EZ-diffusion
+
+EZ-diffusion (Wagenmakers et al., 2007) omregner accuracy, middel-RT og RT-varians (korrekte svar) til DDM-parametre:
+
+```{r ez-ddm}
+ez_diffusion <- function(pc, vrt, mrt, n, s = 0.1) {
+  # Kantkorrektion: accuracy på præcis 1 eller 0.5 giver uendelige/udefinerede værdier
+  pc <- ifelse(pc == 1,   1 - 1 / (2 * n), pc)
+  pc <- ifelse(pc == 0.5, 0.5 + 1 / (2 * n), pc)
+  L   <- qlogis(pc)
+  x   <- L * (L * pc^2 - L * pc + pc - 0.5) / vrt
+  v   <- sign(pc - 0.5) * s * x^(1 / 4)
+  a   <- s^2 * L / v
+  y   <- -v * a / s^2
+  mdt <- (a / (2 * v)) * ((1 - exp(y)) / (1 + exp(y)))
+  tibble(v = v, a = a, ter = mrt - mdt)
+}
+
+ez_input <- df_clean %>%
+  group_by(participant, speech_type, loudness, loudness_f) %>%
+  summarise(
+    n   = n(),
+    pc  = mean(correct),
+    mrt = mean(rt[correct == 1]),   # sekunder (EZ bruger s = 0.1)
+    vrt = var(rt[correct == 1]),
+    .groups = "drop"
+  )
+
+ez <- bind_cols(ez_input, ez_diffusion(ez_input$pc, ez_input$vrt, ez_input$mrt, ez_input$n)) %>%
+  filter(is.finite(v), is.finite(a), is.finite(ter))
+
+cat("Celler brugt:", nrow(ez), "af", nrow(ez_input), "\n")
+
+ez %>%
+  pivot_longer(c(v, a, ter), names_to = "parameter", values_to = "værdi") %>%
+  mutate(parameter = recode(parameter, v = "Drift rate (v)",
+                            a = "Boundary (a)", ter = "Non-decision time (s)")) %>%
+  ggplot(aes(x = loudness, y = værdi, colour = speech_type, group = speech_type)) +
+  stat_summary(fun = mean, geom = "line", position = pd) +
+  stat_summary(fun.data = mean_se, geom = "pointrange", position = pd) +
+  scale_x_continuous(breaks = unname(LOUDNESS_DB)) +
+  facet_wrap(~ parameter, scales = "free_y") +
+  labs(x = "Loudness", y = NULL, colour = "Speech type", title = "EZ-diffusion-parameters") +
+  theme_bw() +
+  scale_colour_brewer(palette = "Paired", direction = -1, labels= c(tale = "Speech", hvisket = "Whispered"))
+
+```
+
+```{r ez-models, warning=TRUE}
+m_ez_v   <- lmer(v   ~ speech_type * loudness_f + (1 | participant), data = ez)
+m_ez_a   <- lmer(a   ~ speech_type * loudness_f + (1 + speech_type | participant), data = ez)
+m_ez_ter <- lmer(ter ~ speech_type * loudness_f + (1 | participant), data = ez)
+
+anova(m_ez_v)
+anova(m_ez_a)
+anova(m_ez_ter)
+
+# Opfølgning på interaktionen for a
+emmeans(m_ez_a, pairwise ~ speech_type | loudness_f)
+```
+
+```{r}
+isSingular(m_ez_v)
+isSingular(m_ez_a)
+isSingular(m_ez_ter)
+```
+
+------------------------------------------------------------------------
+
+# Session info
+
+```{r session-info}
+sessionInfo()
+```
